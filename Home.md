@@ -1,0 +1,1 @@
+Welcome to Brendan Doucette's Journal-entries wiki!
