@@ -1,11 +1,11 @@
 # Syntax and Semantics
 Text here
 
-## Data Structures and Libraries
+# Data Structures and Libraries
 Text here
 
-### Supported Paradigms
+# Supported Paradigms
 Text here
 
-#### Under the Hood
+# Under the Hood
 Text here
