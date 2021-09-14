@@ -1,14 +1,17 @@
 # **Syntax and Semantics**
 
-## **Starting thoughts**
-When learning a new language with prior knowledge on another language, learning is simplified by determining the differences between your previous language and the new one. This is exactly what I did when I started to learn how to code basic programs in python.
+## **Starting thoughts and beginning knowledge **
+When it comes to programming languages there tends to be a lot of similarities between different languages. There are many differences in the Syntax of different languages, but often there is an equivalent of most functions in a variety of other languages. Having prior knowledge in Java made transitioning to Python quite simple, as I found there was quite a lot of similarities and overlap. I began my research into Python by learning the similarities to Java, if I can understand how a function works within Java it made the only obstacle learning the new Syntax. 
 
-## **Beginners Python Knowledge**
+## **Script Based Language **
+Python is an scripting language, meaning that the program is not compiled, rather it is interpreted at runtime rather than before hand as seen in a language like Java. Similarly Javascript and Matlab which are also covered in this wiki are Scripting languages. There are benefits to this of course as this makes it beginner friendly, and makes editing the program less of a hassle as you do not have to deal with re-compiling the program, you just simply run it once you have made your changes. 
 
-## **Basic Python Syntax**
+## **Python Data Types**
+In Python there are a number of commonly used data types, these include but are not limited to: int (Integers), float (Floating Point Numbers), str (Strings).
+
 
 ## **Basic connections to Java**
-The first thing I checked once I started learning Python was the vocabulary for the language, to compare it to what I know from Java. Here I found the Python alternatives to all the functions I know from Java, such as print(), Conditional Statements, input(), imports, and others.
+The first thing I checked once I started learning Python was the vocabulary for the language, to compare it to what I know from Java. Here I found the Python alternatives to common functions I know from Java, such as print(), Conditional Statements, input(), imports, and others.
 
 ## **Declaring variables**
 Early on I discovered that you do not need to declare a type for variables within Python like you do in java, as python mostly does this on its own. You can edit the type of a variable through code but you do not initially need to declare the variable as an int for example.
@@ -58,7 +61,7 @@ len() This function returns the length of a given parameter. You can get the len
 Similarly to Java there are data types and structures that can be imported. Math can be imported for use, similarly to Java, it includes similar functions such as square roots, pi and others. 
 
 ## **Lists**
-Lists are a way of keeping multiple instances of data in one variable. Lists function as a way to assign a set of data into one variable, to keep confusion to a minimum. Each position in a list has a value assigned to it, this is called the index. The index starts at 0 and increases by one in each position afterwards. An especially useful feature for lists, as compared to Arrays from Java, is that lists can have any combination of data types within them. A List can contain an Int, Float and a String with no problem, unlike single dimensional arrays in Java, as they are limited to one type.
+Lists are a way of keeping multiple instances of data in one variable. Lists function as a way to assign a set of data into one variable, to keep confusion to a minimum. Each position in a list has a value assigned to it, this is called the index. The index starts at 0 and increases by one in each position afterwards. An especially useful feature for lists, as compared to Arrays from Java, is that lists can have any combination of data types within them. A List can contain an int, Float and a String with no problem, unlike single dimensional arrays in Java, as they are limited to one type.
 The syntax for a list is as follows:
 
 numberlist = [12, 14, 36, 24]
@@ -77,5 +80,5 @@ Text here
 # **Under the Hood**
 Text here
 
-# Resources 
+# Resource for everything Above
 ## https://greenteapress.com/thinkpython2/thinkpython2.pdf
