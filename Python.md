@@ -12,7 +12,7 @@ Colons are used in Python to represent an indented block, typically used at the 
 For example this a method definition within Python: def print_name(name):
 
 As seen above defining a method within Python works similarly to java with a few changes.
-Methods/Operations in Python function very similarly do Java methods, with the biggest change being in their declaration and their formatting.
+Methods/Operations in Python function very similarly to Java methods, with the biggest change being in their declaration and their formatting.
 When defining a method in Python the line begins with "def" which is short for define, this indicate that you will be defining a new method. Then you print out the name of the function and its parameters, then end the line with a semi colon to indicate the beginning of the indentation.
 This is different from Java as curly braces are not used, and no return type is declared. To end the method just add a new line after the last line of code within the indentation and return back to no indentation, there is no need for curly braces, and returns are not necessary unless desired.
 I will expand on the function from above to define a whole method:
