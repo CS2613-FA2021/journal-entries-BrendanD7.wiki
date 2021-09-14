@@ -1,9 +1,9 @@
 # **Syntax and Semantics**
 
-## **Starting thoughts and beginning knowledge **
+## **Starting thoughts and beginning knowledge**
 When it comes to programming languages there tends to be a lot of similarities between different languages. There are many differences in the Syntax of different languages, but often there is an equivalent of most functions in a variety of other languages. Having prior knowledge in Java made transitioning to Python quite simple, as I found there was quite a lot of similarities and overlap. I began my research into Python by learning the similarities to Java, if I can understand how a function works within Java it made the only obstacle learning the new Syntax. 
 
-## **Script Based Language **
+## **Script Based Language**
 Python is an scripting language, meaning that the program is not compiled, rather it is interpreted at runtime rather than before hand as seen in a language like Java. Similarly Javascript and Matlab which are also covered in this wiki are Scripting languages. There are benefits to this of course as this makes it beginner friendly, and makes editing the program less of a hassle as you do not have to deal with re-compiling the program, you just simply run it once you have made your changes. 
 
 ## **Python Data Types**
