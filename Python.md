@@ -31,18 +31,18 @@ When defining a method in Python the line begins with "def" which is short for d
 This is different from Java as curly braces are not used, and no return type is declared. To end the method just add a new line after the last line of code within the indentation and return back to no indentation, there is no need for curly braces, and returns are not necessary unless desired.
 I will expand on the function from above to define a whole method:
 
-def print_name(name):
-    print('Hi ' + name + '!')  ***Rewrite this with python formatting ***
+`def print_name(name):`
+    `print('Hi ' + name + '!')`
 
 ## **Conditional Statements and loops**
 Conditionals operate just as they read. Some examples of conditionals are if, else, while, and for.
 The syntax is usually just the word, with the only exceptions being operations like else if, which is abbreviated as "elif" in Python.
 Loops operate differently in Python than they do in Java. In Python loops can be performed quite simply. Some examples are listed below
-for i in range(10):
+`for i in range(10):`
 
-for x in array:
+`for x in array:`
 
-while x >= 0:
+`while x >= 0:`
 
 ## **Recursion**
 Recursion is the act of repeatedly calling on an operation within itself to simplify calculations. The operation is called on until a base case is reached, and with each call a change must be made, like an index being increased by one for example. Functionally Recursion is the same within Java as it is in Python.
@@ -64,15 +64,15 @@ Similarly to Java there are data types and structures that can be imported. Math
 Lists are a way of keeping multiple instances of data in one variable. Lists function as a way to assign a set of data into one variable, to keep confusion to a minimum. Each position in a list has a value assigned to it, this is called the index. The index starts at 0 and increases by one in each position afterwards. An especially useful feature for lists, as compared to Arrays from Java, is that lists can have any combination of data types within them. A List can contain an int, Float and a String with no problem, unlike single dimensional arrays in Java, as they are limited to one type.
 The syntax for a list is as follows:
 
-numberlist = [12, 14, 36, 24]
-messylist = [12, 2.0, 'hello']
+`numberlist = [12, 14, 36, 24]`
+`messylist = [12, 2.0, 'hello']`
 
 
 ## **Dictionaries**
 Dictionaries are like lists, with their main distinction being that the indexes can be of any type. This is quite unique as you can name each index how you please, or however may benefit your program. The indexes in a dictionary are known as "keys". An important thing to take note of in dictionaries is that the elements of a dictionary do not have an order, this may cause the elements of a dictionary to be rearranged from your input compared to the output. This should not be an issue though as you usually will not be traversing a dictionary in a fashion where its physical order will matter, as you have created the key names anyways.
-Below is an example of the creation and output of a dictionary. Output is included to show the change in order:
-complementarycolors = dict()
-complementarycolors = {'red': 'green', 'blue': 'orange', 'yellow': 'violet'}
+Below is an example of the creation of a dictionary:
+`complementarycolors = dict()`
+`complementarycolors = {'red': 'green', 'blue': 'orange', 'yellow': 'violet'}`
 
 # **Supported Paradigms**
 Text here
