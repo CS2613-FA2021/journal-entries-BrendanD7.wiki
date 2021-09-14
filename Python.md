@@ -18,6 +18,7 @@ This is different from Java as curly braces are not used, and no return type is 
 I will expand on the function from above to define a whole method:
 
 def print_name(name):
+    
     print('Hi ' + name + '!')
 
 
