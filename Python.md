@@ -77,5 +77,5 @@ Text here
 # **Under the Hood**
 Text here
 
-# **Resources: **
+# **Resources **
 ## https://greenteapress.com/thinkpython2/thinkpython2.pdf
