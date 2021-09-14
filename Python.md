@@ -1,26 +1,26 @@
 # Syntax and Semantics
 
-## Starting thoughts
+### Starting thoughts
 When learning a new language with prior knowledge on another language, learning is simplified by determining the differences between your previous language and the new one. This is exactly what I did when I started to learn how to code basic programs in python.
 
-## Beginners Python Knowledge
+### Beginners Python Knowledge
 
-## Basic Python Syntax
+### Basic Python Syntax
 
-## Basic connections to Java
+### Basic connections to Java
 The first thing I checked once I started learning Python was the vocabulary for the language, to compare it to what I know from Java. Here I found the Python alternatives to all the functions I know from Java, such as print(), Conditional Statements, input(), imports, and others.
 
-## Declaring variables
+### Declaring variables
 Early on I discovered that you do not need to declare a type for variables within Python like you do in java, as python mostly does this on its own. You can edit the type of a variable through code but you do not initially need to declare the variable as an int for example.
 Typically following this structure a variable is declared quite simply: num = 2 or name = Brendan
 
-## Colons
+### Colons
 In java most lines end with a semi colon to indicate the end of the line, this is not necessary within java as the interpreter handles.
 Colons are used in Python to represent an indented block, typically used at the start of operations and conditional statements.
 For example this a method definition within Python: def print_name(name):
 
 
-## Defining an operation
+### Defining an operation
 Operations help to simplify programs so that every line of code does not need to be executed within the same setting. Operations perform functions coded by the programmer such as finding the sum of two numbers, making it so the programmer can use the function multiple times if needed without having to type out the whole function again whenever they need it.
 As seen above defining an operation within Python works similarly to Java with a few changes.
 Methods/Operations in Python function very similarly to Java methods, with the biggest change being in their declaration and their formatting.
@@ -31,7 +31,7 @@ I will expand on the function from above to define a whole method:
 def print_name(name):
     print('Hi ' + name + '!')  ***Rewrite this with python formatting ***
 
-## Conditional Statements and loops
+### Conditional Statements and loops
 Conditionals operate just as they read. Some examples of conditionals are if, else, while, and for.
 The syntax is usually just the word, with the only exceptions being operations like else if, which is abbreviated as "elif" in Python.
 Loops operate differently in Python than they do in Java. In Python loops can be performed quite simply. Some examples are listed below
@@ -41,12 +41,12 @@ for x in array:
 
 while x >= 0:
 
-## Recursion
+### Recursion
 Recursion is the act of repeatedly calling on an operation within itself to simplify calculations. The operation is called on until a base case is reached, and with each call a change must be made, like an index being increased by one for example. Functionally Recursion is the same within Java as it is in Python.
 
 
 
-## Other useful functions
+### Other useful functions
 This section will include other useful functions that I did not find important enough to write entire sections on. Each will have a brief description on their uses and syntax.
 
 len() This function returns the length of a given parameter. You can get the length of a string, a list and dictionary.
@@ -54,10 +54,10 @@ len() This function returns the length of a given parameter. You can get the len
 
 # Data Structures and Libraries
 
-## Importable Functions
+### Importable Functions
 Similarly to Java there are data types and structures that can be imported. Math can be imported for use, similarly to Java, it includes similar functions such as square roots, pi and others. 
 
-## Lists
+### Lists
 Lists are a way of keeping multiple instances of data in one variable. Lists function as a way to assign a set of data into one variable, to keep confusion to a minimum. Each position in a list has a value assigned to it, this is called the index. The index starts at 0 and increases by one in each position afterwards. An especially useful feature for lists, as compared to Arrays from Java, is that lists can have any combination of data types within them. A List can contain an Int, Float and a String with no problem, unlike single dimensional arrays in Java, as they are limited to one type.
 The syntax for a list is as follows:
 
@@ -65,7 +65,7 @@ numberlist = [12, 14, 36, 24]
 messylist = [12, 2.0, 'hello']
 
 
-## Dictionaries
+### Dictionaries
 Dictionaries are like lists, with their main distinction being that the indexes can be of any type. This is quite unique as you can name each index how you please, or however may benefit your program. The indexes in a dictionary are known as "keys". An important thing to take note of in dictionaries is that the elements of a dictionary do not have an order, this may cause the elements of a dictionary to be rearranged from your input compared to the output. This should not be an issue though as you usually will not be traversing a dictionary in a fashion where its physical order will matter, as you have created the key names anyways.
 Below is an example of the creation and output of a dictionary. Output is included to show the change in order:
 complementarycolors = dict()
@@ -78,4 +78,4 @@ Text here
 Text here
 
 # Resources: 
-## https://greenteapress.com/thinkpython2/thinkpython2.pdf
+### https://greenteapress.com/thinkpython2/thinkpython2.pdf
