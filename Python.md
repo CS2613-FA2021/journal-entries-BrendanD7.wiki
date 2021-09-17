@@ -3,9 +3,6 @@
 ## **Starting thoughts and beginning knowledge**
 When it comes to programming languages there tends to be a lot of similarities between different languages. There are many differences in the Syntax of different languages, but often there is an equivalent of most functions in a variety of other languages. Having prior knowledge in Java made transitioning to Python quite simple, as I found there was quite a lot of similarities and overlap. I began my research into Python by learning the similarities to Java, if I can understand how a function works within Java it made the only obstacle learning the new Syntax. 
 
-## **Script Based Language**
-Python is an scripting language, meaning that the program is not compiled, rather it is interpreted at runtime rather than before hand as seen in a language like Java. Similarly Javascript and Matlab which are also covered in this wiki are Scripting languages. There are benefits to this of course as this makes it beginner friendly, and makes editing the program less of a hassle as you do not have to deal with re-compiling the program, you just simply run it once you have made your changes. 
-
 ## **Python Data Types**
 In Python there are a number of commonly used data types, these include but are not limited to: int (Integers), float (Floating Point Numbers), str (Strings).
 
@@ -53,6 +50,10 @@ Recursion is the act of repeatedly calling on an operation within itself to simp
 This section will include other useful functions that I did not find important enough to write entire sections on. Each will have a brief description on their uses and syntax.
 
 len() This function returns the length of a given parameter. You can get the length of a string, a list and dictionary.
+
+del() This function deletes an object. It is useful for removing objects from lists and dictionaries
+
+
  
 
 # **Data Structures and Libraries**
@@ -75,10 +76,15 @@ Below is an example of the creation of a dictionary:
 `complementarycolors = {'red': 'green', 'blue': 'orange', 'yellow': 'violet'}`
 
 # **Supported Paradigms**
-Text here
+Python is a diverse language with support for many paradigms. Python supports Imperative, Functional, Procedural and Object-Oriented programming.  Python uses pass-by-reference values
 
 # **Under the Hood**
-Text here
+
+## **Script Based Language**
+Python is an scripting language, meaning that the program is not compiled, rather it is interpreted at runtime rather than before hand as seen in a language like Java. Similarly Javascript and Matlab which are also covered in this wiki are Scripting languages. There are benefits to this of course as this makes it beginner friendly, and makes editing the program less of a hassle as you do not have to deal with re-compiling the program, you just simply run it once you have made your changes. 
+
+## Versatility of Python
+Python programs are   It is possible to convert Python programs into executable files 
 
 # Resource for everything Above
 ## https://greenteapress.com/thinkpython2/thinkpython2.pdf
