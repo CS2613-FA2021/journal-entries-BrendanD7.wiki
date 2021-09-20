@@ -76,7 +76,16 @@ Below is an example of the creation of a dictionary:
 `complementarycolors = {'red': 'green', 'blue': 'orange', 'yellow': 'violet'}`
 
 # **Supported Paradigms**
-Python is a diverse language with support for many paradigms. Python supports Imperative, Functional, Procedural and Object-Oriented programming.  Python uses pass-by-reference values
+Python is a diverse language with support for many paradigms. Python supports Imperative, Functional, Procedural and Object-Oriented programming.
+
+## Object-Oriented
+Object-Oriented Programming is an idea I am very familiar with coming from a Java background. Object-Oriented programming is a paradigm where objects are the key element. Objects are defined as instances of a class that contains data and functions related to the data. Using inheritance you can define subclasses, or use the data in other programs if needed.  When used correctly Object-Oriented programming makes the code very reusable as you can reuse the class in another program if needed. It also helps to simplify ideas by splitting code into separate classes all with their own purpose in the program. The downsides to this paradigm include a slow speed, as you may have the program reading classes from plenty of other files, as well as the program very likely to face problems due to the code being a bit more complicated due to the use of instances, this was an issue I faced trying to solve question 1 of the assignment.
+
+## Imperative Programming
+
+## Functional Programming
+
+## Procedural Programming
 
 # **Under the Hood**
 
