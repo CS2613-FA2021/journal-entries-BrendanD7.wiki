@@ -53,8 +53,9 @@ len() This function returns the length of a given parameter. You can get the len
 
 del() This function deletes an object. It is useful for removing objects from lists and dictionaries
 
+super() This function imports methods from parent classes. It was useful for the first question to extend the init methods
 
- 
+
 
 # **Data Structures and Libraries**
 
@@ -79,7 +80,7 @@ Below is an example of the creation of a dictionary:
 Python is a diverse language with support for many paradigms. Python supports Imperative, Functional, Procedural and Object-Oriented programming.
 
 ## Object-Oriented
-Object-Oriented Programming is an idea I am very familiar with coming from a Java background. Object-Oriented programming is a paradigm where objects are the key element. Objects are defined as instances of a class that contains data and functions related to the data. Using inheritance you can define subclasses, or use the data in other programs if needed.  When used correctly Object-Oriented programming makes the code very reusable as you can reuse the class in another program if needed. It also helps to simplify ideas by splitting code into separate classes all with their own purpose in the program. The downsides to this paradigm include a slow speed, as you may have the program reading classes from plenty of other files, as well as the program very likely to face problems due to the code being a bit more complicated due to the use of instances, this was an issue I faced trying to solve question 1 of the assignment.
+Object-Oriented Programming is an idea I am very familiar with coming from a Java background. Object-Oriented programming is a paradigm where objects are the key element. Objects are defined as instances of a class that contains data and functions related to the data. Using inheritance you can define subclasses, or use the data in other programs if needed.  When used correctly Object-Oriented programming makes the code very reusable as you can reuse the class in another program if needed. It also helps to simplify ideas by splitting code into separate classes all with their own purpose in the program. The downsides to this paradigm include a slow speed, as you may have the program reading classes from plenty of other files, as well as the program very likely to face problems due to the code being a bit more complicated due to the use of instances, this was an issue I faced trying to solve question 1 of the assignment. I had tried to import method from the Dog class many times which just led me to errors, this was due to my improper imports and not defining some of my methods correctly. After solving the problem finishing the program followed quite quickly as dividing the classes made coming up with the solution quite simple.
 
 ## Imperative Programming
 
@@ -93,7 +94,14 @@ Object-Oriented Programming is an idea I am very familiar with coming from a Jav
 Python is an scripting language, meaning that the program is not compiled, rather it is interpreted at runtime rather than before hand as seen in a language like Java. Similarly Javascript and Matlab which are also covered in this wiki are Scripting languages. There are benefits to this of course as this makes it beginner friendly, and makes editing the program less of a hassle as you do not have to deal with re-compiling the program, you just simply run it once you have made your changes. 
 
 ## Versatility of Python
-Python programs are   It is possible to convert Python programs into executable files 
+Python is a very versatile language due to its wide range of software it can develop. The several supported paradigms and the ease of use make it a very simple option to pick for developing a program. While there may be programs that face specific problems better than python, not many come close to its range of uses and versatility. Python programs can be run from the terminal, or converted into executable files using PyInstaller. 
 
-# Resource for everything Above
-## https://greenteapress.com/thinkpython2/thinkpython2.pdf
+# Resources
+## Textbook where I learned all of the Syntax and Semantics section
+### https://greenteapress.com/thinkpython2/thinkpython2.pdf
+
+## Website that helped me understand inheritance clearly
+### https://www.digitalocean.com/community/tutorials/understanding-class-inheritance-in-python-3 
+
+## Python Error Database I used for Debugging
+### https://docs.python.org/3/tutorial/errors.html
