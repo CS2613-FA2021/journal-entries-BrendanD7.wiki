@@ -103,5 +103,11 @@ Python is a very versatile language due to its wide range of software it can dev
 ## Website that helped me understand inheritance clearly
 ### https://www.digitalocean.com/community/tutorials/understanding-class-inheritance-in-python-3 
 
+## Resource for Object-Oriented programming
+### https://realpython.com/python3-object-oriented-programming/
+
+## Resource for pyTest
+### https://realpython.com/pytest-python-testing/
+
 ## Python Error Database I used for Debugging
 ### https://docs.python.org/3/tutorial/errors.html
