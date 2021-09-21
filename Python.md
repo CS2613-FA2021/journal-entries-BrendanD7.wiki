@@ -3,22 +3,22 @@
 ## **Starting thoughts and beginning knowledge**
 When it comes to programming languages there tends to be a lot of similarities between different languages. There are many differences in the Syntax of different languages, but often there is an equivalent of most functions in a variety of other languages. Having prior knowledge in Java made transitioning to Python quite simple, as I found there was quite a lot of similarities and overlap. I began my research into Python by learning the similarities to Java, if I can understand how a function works within Java it made the only obstacle learning the new Syntax. 
 
-## **Python Data Types**
-In Python there are a number of commonly used data types, these include but are not limited to: int (Integers), float (Floating Point Numbers), str (Strings).
-
-
 ## **Basic connections to Java**
 The first thing I checked once I started learning Python was the vocabulary for the language, to compare it to what I know from Java. Here I found the Python alternatives to common functions I know from Java, such as print(), Conditional Statements, input(), imports, and others.
 
+## **Python Data Types**
+In Python there are a number of commonly used data types, these include but are not limited to: int (Integers), float (Floating Point Numbers), str (Strings).
+
 ## **Declaring variables**
 Early on I discovered that you do not need to declare a type for variables within Python like you do in java, as python mostly does this on its own. You can edit the type of a variable through code but you do not initially need to declare the variable as an int for example.
-Typically following this structure a variable is declared quite simply: num = 2 or name = Brendan
+Typically following this structure a variable is declared quite simply: num = 2 or name = Brendan.
+It is also possible to change the type of a variable quite simply: num = str(2)
 
 ## **Colons**
-In java most lines end with a semi colon to indicate the end of the line, this is not necessary within java as the interpreter handles.
-Colons are used in Python to represent an indented block, typically used at the start of operations and conditional statements.
-For example this a method definition within Python: def print_name(name):
-
+In java most lines end with a semi colon to indicate the end of the line, this is not necessary within java as the interpreter handles reading the program differently. In Python colons are used to represent an indented block, typically used at the start of operations and conditional statements. There is no need for the use of a semi colon at the end of a line of code, and colons are only necessary at the start of a Class, Statement, Conditional Statement and others.
+For example this a method definition within Python: 
+`def print_name(name):`
+    `print(name)`
 
 ## **Defining an operation**
 Operations help to simplify programs so that every line of code does not need to be executed within the same setting. Operations perform functions coded by the programmer such as finding the sum of two numbers, making it so the programmer can use the function multiple times if needed without having to type out the whole function again whenever they need it.
