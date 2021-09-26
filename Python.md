@@ -1,4 +1,7 @@
 # _**Syntax and Semantics**_
+![](https://www.python.org/static/community_logos/python-logo.png)
+
+Image Source: https://www.python.org/community/logos/
 
 ## **Starting thoughts and beginning knowledge**
 When it comes to programming languages there tends to be a lot of similarities between different languages. There are many differences in the Syntax of different languages, but often there is an equivalent of most functions in a variety of other languages. Having prior knowledge in Java made transitioning to Python quite simple, as I found there was quite a lot of similarities and overlap. I began my research into Python by learning the similarities to Java, if I can understand how a function works within Java it made the only obstacle learning the new Syntax. 
@@ -35,6 +38,7 @@ I will expand on the function from above to define a whole method:
 Conditionals operate just as they read. Some examples of conditionals are if, else, while, and for.
 The syntax is usually just the word, with the only exceptions being operations like else if, which is abbreviated as "elif" in Python.
 Loops operate differently in Python than they do in Java. In Python loops can be performed quite simply. Some examples are listed below
+
 `for i in range(10):`
 
 `for x in array:`
@@ -59,6 +63,8 @@ super() This function imports methods from parent classes. It was useful for the
 **https://greenteapress.com/thinkpython2/thinkpython2.pdf**
 
 # _**Data Structures and Libraries**_
+![](https://d1jnx9ba8s6j9r.cloudfront.net/blog/wp-content/uploads/2019/10/TreeStructure-Data-Structures-in-Python-Edureka1.png)
+### Sourse of Image: https://www.edureka.co/blog/data-structures-in-python/
 
 ## **Importable Functions**
 Similarly to Java there are data types and structures that can be imported. Math can be imported for use, similarly to Java, it includes similar functions such as square roots, pi and others. 
@@ -78,6 +84,9 @@ Below is an example of the creation of a dictionary:
 `complementarycolors = {'red': 'green', 'blue': 'orange', 'yellow': 'violet'}`
 
 # _**Supported Paradigms**_
+![](https://media.geeksforgeeks.org/wp-content/uploads/1-344.png)
+Source for Image: https://www.geeksforgeeks.org/introduction-of-programming-paradigms/
+
 Python is a diverse language with support for many paradigms. Python supports Imperative, Functional, Procedural and Object-Oriented programming.
 
 ## Object-Oriented
@@ -99,6 +108,8 @@ Functional Programming is a way of developing a program that uses only "pure fun
 Procedural Programming is pretty much the opposite of Functional Programming, it emphasizes a change in the programs state. It is derived from imperative programming and follows many of the same ideas. In procedural programming the program follows many function calls, data is kept separate from the functions as they are used to determine a result, rather than having the function be the result themselves. Procedural programming is supported within Python but it is not as useful as it would be in other languages like C.
 
 # _**Under the Hood**_
+![](https://clipart.world/wp-content/uploads/2020/08/cool-guy-thinking-png.png)
+Image Source: https://clipart.world/thinking-clipart/cool-guy-thinking-png/
 
 ## **Script Based Language**
 Python is an scripting language, meaning that the program is not compiled, rather it is interpreted at runtime rather than before hand as seen in a language like Java. Similarly Javascript and Matlab which are also covered in this wiki are Scripting languages. There are benefits to this of course as this makes it beginner friendly, and makes editing the program less of a hassle as you do not have to deal with re-compiling the program, you just simply run it once you have made your changes. 
