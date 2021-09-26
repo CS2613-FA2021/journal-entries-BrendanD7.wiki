@@ -46,7 +46,7 @@ Loops operate differently in Python than they do in Java. In Python loops can be
 `while x >= 0:`
 
 ## **Recursion**
-Recursion is the act of repeatedly calling on an operation within itself to simplify calculations. The operation is called on until a base case is reached, and with each call a change must be made, like an index being increased by one for example. Functionally Recursion is the same within Java as it is in Python.
+Recursion is the act of repeatedly calling on an operation within itself to simplify calculations. The operation is called on until a base case is reached, and with each call a change must be made, like an index being increased by one for example. Functionally Recursion is the same within Java as it is in Python. Recusion is useful for solving complex formulas that can be simplified down to easier forms.
 
 
 
@@ -59,7 +59,7 @@ del() This function deletes an object. It is useful for removing objects from li
 
 super() This function imports methods from parent classes. It was useful for the first question to extend the init methods
 
-## **Source of Syntax and Semantics Section**
+## _**Source of Syntax and Semantics Section**_
 **https://greenteapress.com/thinkpython2/thinkpython2.pdf**
 
 # _**Data Structures and Libraries**_
@@ -92,10 +92,10 @@ Python is a diverse language with support for many paradigms. Python supports Im
 ## Object-Oriented
 Object-Oriented Programming is an idea I am very familiar with coming from a Java background. Object-Oriented programming is a paradigm where objects are the key element. Objects are defined as instances of a class that contains data and functions related to the data. Using inheritance you can define subclasses, or use the data in other programs if needed.  When used correctly Object-Oriented programming makes the code very reusable as you can reuse the class in another program if needed. It also helps to simplify ideas by splitting code into separate classes all with their own purpose in the program. The downsides to this paradigm include a slow speed, as you may have the program reading classes from plenty of other files, as well as the program very likely to face problems due to the code being a bit more complicated due to the use of instances, this was an issue I faced trying to solve question 1 of the assignment. I had tried to import method from the Dog class many times which just led me to errors, this was due to my improper imports and not defining some of my methods correctly. After solving the problem finishing the program followed quite quickly as dividing the classes made coming up with the solution quite simple.
 
-## **Resource for Object-Oriented programming**
+## _**Resource for Object-Oriented programming**_
 **https://realpython.com/python3-object-oriented-programming/**
 
-## **Website that helped me understand inheritance clearly**
+## _**Website that helped me understand inheritance clearly**_
 **https://www.digitalocean.com/community/tutorials/understanding-class-inheritance-in-python-3** 
 
 ## **Imperative Programming**
