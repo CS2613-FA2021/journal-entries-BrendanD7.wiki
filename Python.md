@@ -20,8 +20,8 @@ It is also possible to change the type of a variable quite simply: num = str(2)
 ## **Colons**
 In java most lines end with a semi colon to indicate the end of the line, this is not necessary within java as the interpreter handles reading the program differently. In Python colons are used to represent an indented block, typically used at the start of operations and conditional statements. There is no need for the use of a semi colon at the end of a line of code, and colons are only necessary at the start of a Class, Statement, Conditional Statement and others.
 For example this a method definition within Python: 
-`def print_name(name):`
-    `print(name)`
+`def print_name(name):
+print(name)`
 
 ## **Defining an operation**
 Operations help to simplify programs so that every line of code does not need to be executed within the same setting. Operations perform functions coded by the programmer such as finding the sum of two numbers, making it so the programmer can use the function multiple times if needed without having to type out the whole function again whenever they need it.
@@ -31,8 +31,8 @@ When defining a method in Python the line begins with "def" which is short for d
 This is different from Java as curly braces are not used, and no return type is declared. To end the method just add a new line after the last line of code within the indentation and return back to no indentation, there is no need for curly braces, and returns are not necessary unless desired.
 I will expand on the function from above to define a whole method:
 
-`def print_name(name):`
-    `print('Hi ' + name + '!')`
+`def print_name(name):
+    print('Hi ' + name + '!')`
 
 ## **Conditional Statements and loops**
 Conditionals operate just as they read. Some examples of conditionals are if, else, while, and for.
