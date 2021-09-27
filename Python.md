@@ -125,6 +125,7 @@ Procedural Programming is pretty much the opposite of Functional Programming, it
 
 # _**Under the Hood**_
 ![](https://clipart.world/wp-content/uploads/2020/08/cool-guy-thinking-png.png)
+
 Image Source: https://clipart.world/thinking-clipart/cool-guy-thinking-png/
 
 ## **Script Based Language**
