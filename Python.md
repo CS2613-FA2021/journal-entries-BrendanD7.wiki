@@ -9,6 +9,10 @@ When it comes to programming languages there tends to be a lot of similarities b
 ## **Basic connections to Java**
 The first thing I checked once I started learning Python was the vocabulary for the language, to compare it to what I know from Java. Here I found the Python alternatives to common functions I know from Java, such as print(), Conditional Statements, input(), imports, and others.
 
+![](https://1000logos.net/wp-content/uploads/2020/09/Java-Logo-500x313.png)
+
+Image Source: https://1000logos.net/java-logo/
+
 ## **Python Data Types**
 In Python there are a number of commonly used data types, these include but are not limited to: int (Integers), float (Floating Point Numbers), str (Strings).
 
@@ -82,6 +86,18 @@ Dictionaries are like lists, with their main distinction being that the indexes 
 Below is an example of the creation of a dictionary:
 `complementarycolors = dict()`
 `complementarycolors = {'red': 'green', 'blue': 'orange', 'yellow': 'violet'}`
+
+## **File I/O**
+File I/O (Input/Output) is a useful aspect to many languages. File I/O involves reading and writing files within Python code. With File I/O You can write data to text files and read data from files. Files can be in many formats including CSV(Comma Separated Values) TXT, Excel sheets and more. File I/O Is very important in companies as you can write programs to read data from files, and return results on command, this would save lots of time from manually calculating each result physically. File I/O is actually very simple in Python compared to languages like Java. I Found learning how to read and write files very clear and simple. The syntax is usually obvious as to what the function does. For example opening files can be done by this line of code: 
+
+`File = open('example.txt')`
+
+Below is an example of how to write CSV files with the formatting required for the file:
+
+`with open('gardens.csv', encoding='utf-8-sig') as csv_file:
+    csv_reader = csv.reader(csv_file, delimiter = ',')`
+
+![](https://filestore.community.support.microsoft.com/api/images/097670f5-ede5-4260-86c9-1189c9e8aa2b?upload=true)
 
 # _**Supported Paradigms**_
 ![](https://media.geeksforgeeks.org/wp-content/uploads/1-344.png)
