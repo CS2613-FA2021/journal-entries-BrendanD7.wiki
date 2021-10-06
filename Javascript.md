@@ -1,11 +1,86 @@
 # Syntax and Semantics
-Text here
+![](https://venturebeat.com/wp-content/uploads/2018/01/javascript.jpg?w=750&strip=all)
+
+Image Source: https://venturebeat.com/2021/04/23/4-reasons-to-learn-machine-learning-with-javascript/
+
+## Starting Thoughts
+Transitioning to Javascript will be more challenging for me than the transition to Python was. I have no experience in web development languages like Javascript. When transitioning to Python from Java I already understood how a program should operate, and how to structure my program. With Javascript program structure and the purpose the program serves are very different. The new algorithms in Javascript will be my biggest obstacle, but due to the similar syntax to Java, I should be able to jump straight into learning how to make a program.
+
+## Similarities to other Languages
+Semi-Colons make a return from Java in Javascript, But with a catch, they are not actually needed for a program. In Javascript Semi-Colons are completely optional and serve no purpose to the program itself, they are included only to make the code more readable. Because of this, it is best practice to include semi-colons as the end of lines just like you would do in Java to be consistent, as well as making the code easier to read. 
+The syntax in Javascript contains some similarities to Java. For example, curly braces are used for code blocks, boolean methods and loops are indicated the same: (if, else, while, for). Below is an example comparing some syntax between Javascript and Java, With Javascript on Top and Java on the bottom:
+
+![](https://i.imgur.com/YoZPxvl.png)
+
+
+## Data Types
+In Javascript, there are only 3 primary primitive data types. These data types are string, boolean, and number. String and boolean are common data types to other programs, but my first exposure to the number data type is through Javascript. As the name suggests, a number represents a number. The main difference with number declaration in Javascript is that there are no integers, floating-point numbers, or double numbers, they are all just considered a number in Javascript. This simplifies the declaration for numbers as the different kinds of numbers are combined into one data type. 
+
+## Declaring Variables
+Variables in Javascript are declared dynamically. Similar to Python, these variables can have their type changed later on, and the type does not need to be indicated when the variable is initially defined. When declaring a variable in java the keywords "let" or "var" are used to indicate the creating of a variable. Either keyword will create a variable, with the difference being in their scope. It is good practice to use let instead of var due to "let" being block-scoped while "var" is function scoped. This can create issues in the program due to var not reaching as far into the program as it may be needed to, so using "let" instead is good practice to not encounter these errors. As seen below is an example of variables being defined:
+```Javascript
+let name = 'Brendan';
+let number = 2;
+var name2 = 'Doucette';
+var isFalse = false;
+```
+
+## Functions 
+Functions in Javascript serve the purpose of defining a block of code into a "Function", where you can call the block of code by calling on that function. ***** ADD TO THIS****** 
+Below is an example of defining a simple function in JavaScript
+```Javascript
+function square(number)  {
+    return number * number;
+}
+```
+
+## Classes 
+Classes operate similarly to how they do in Java. Classes exist as a blueprint for creating objects and methods. Unlike in Java, classes in Javascript are more like a special function. To define a class in Javascript the Syntax is simple, as seen below:
+```Javascript
+class Point() {
+    constructor(x, y) {
+        this.x = x;
+        this.y = y;
+    }
+    toString() {
+        return "Point[x=" + x + ", y=" + y + "]";
+    }
+}
+```
+
+
+## Output in Javascript
+In Javascript, the user does not typically interact with a terminal. Javascript usually operates on behind-the-scenes code, that is used in a format such as an HTML website. Though there is a console within HTML websites to display information, and information can also be viewed with extensions like Node.js which displays the output in the terminal just like java would. Below there is an example of the HTML console as well as a test run of Node on the same test case. As seen in the images the output to Node is a lot more natural, and a lot less work to access as you do not have to create an HTML file to run the website where you will access the console. Node is my preferred method for testing outputs.
+
+### Output to Node
+![](https://i.imgur.com/bGZFwFY.png)
+
+### Output to HTML Console
+![](https://i.imgur.com/J886Nio.png)
+
+
+
 
 # Data Structures and Libraries
-Text here
+![](https://res.cloudinary.com/practicaldev/image/fetch/s--_nqttmjZ--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://cdn.hashnode.com/res/hashnode/image/upload/v1619611250125/8tZFEKg3Y.png)
+
+Image Source: https://dev.to/nehasoni__/7-javascript-data-structures-you-must-know-57ah
+
 
 # Supported Paradigms
-Text here
+![](https://ultimatecourses.com/assets/post/an-introduction-to-javascript/3-44dc5ec334b16422d5a8403559e8bf6eb11d4963eec71f9df955745ffc16360c.jpg)
+
+Image Source: https://ultimatecourses.com/blog/an-introduction-to-javascript
+
+## Object-Oriented
+
+## Functional
+
+## Procedural
+
+## Prototypal
 
 # Under the Hood
-Text here
+
+## Web Development
+Javascript is one of the most popular languages to use for website development. Javascript helps to make websites more dynamic, adding features that help to increase the uses of the website. Javascript is a popular language due to its quality, range of support, variability, and because it is simple and easy to learn.
