@@ -59,12 +59,31 @@ In Javascript, the user does not typically interact with a terminal. Javascript 
 ![](https://i.imgur.com/J886Nio.png)
 
 
-
-
 # Data Structures and Libraries
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--_nqttmjZ--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://cdn.hashnode.com/res/hashnode/image/upload/v1619611250125/8tZFEKg3Y.png)
 
 Image Source: https://dev.to/nehasoni__/7-javascript-data-structures-you-must-know-57ah
+
+## Arrays
+Arrays in Javascript operate similar to how lists work in Python. An array is a list of objects, the objects in Javascript can be of any type. In a Javascript array, the contents can be String, Number, and object. You are not limited to a single type in an array, like in Java. This can be useful in many cases because you can have a multipurpose array, with numbers and strings contained in it, while in Java the array can only be strings, or only be integers. To define an array in Javascript Square Brackets are used to indicate the creation of an array. You can fill the array when it is created or add/remove elements later with methods like "splice" and "push". An element in an array is indexed by its position in the array, starting from 0, and increasing by 1 each element you move to the right. Below is an example of creating an array, as well as adding to it, removing an element, looping through the array, and printing it.
+
+```Javascript
+// Create Array
+let exampleArray = [1,2,3,4,5];
+exampleArray.push(9); // Adds 9 To The Array
+exampleArray.splice(2, 1); // Removes 3 from the Array
+// Loop Array and Print Values
+ for(let i=0; i<exampleArray.length; i++) {
+     console.log(exampleArray[i]);
+ }
+
+```
+
+## Output From Array Test
+
+![](https://i.imgur.com/jpZmG2x.png)
+
+## HTML
 
 
 # Supported Paradigms
@@ -84,3 +103,6 @@ Image Source: https://ultimatecourses.com/blog/an-introduction-to-javascript
 
 ## Web Development
 Javascript is one of the most popular languages to use for website development. Javascript helps to make websites more dynamic, adding features that help to increase the uses of the website. Javascript is a popular language due to its quality, range of support, variability, and because it is simple and easy to learn.
+
+
+## My Opinions On Javascript
