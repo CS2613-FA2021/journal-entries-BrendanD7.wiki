@@ -86,6 +86,9 @@ exampleArray.splice(2, 1); // Removes 3 from the Array
 ## HTML
 
 
+## Node.js
+
+
 # Supported Paradigms
 ![](https://ultimatecourses.com/assets/post/an-introduction-to-javascript/3-44dc5ec334b16422d5a8403559e8bf6eb11d4963eec71f9df955745ffc16360c.jpg)
 
