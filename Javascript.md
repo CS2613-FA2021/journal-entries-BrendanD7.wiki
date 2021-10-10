@@ -84,9 +84,27 @@ exampleArray.splice(2, 1); // Removes 3 from the Array
 ![](https://i.imgur.com/jpZmG2x.png)
 
 ## HTML
+HTML or (Hypertext Markup Language) is a standardized Markup language that makes up the front end of most websites. HTML is the framework that describes how a website should display text, images, interactivity, and more.  HTML consists of a set of markup symbols and codes that design the formatting of a web page. When it comes to specific commands, HTML is very limited, that's where javascript comes into play. Javascript is often used to design scripts for HTML web pages. Javascript code can be implemented as part of the HTML source code and allows for the web page to be interactive. Lets say we add a button to the page using HTML, and we implement a Javascript code that makes it so the webpage displays the word "Button Pressed" after the button is interacted with. This simple example is a basic representation of what Javascript is capable of in cooperation with HTML. Below Is an Example of basic HTML structure and implementing some Javascript code into the website.
+```HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Example Test</h1>
+    <script src="Example.js"></script>
+</body>
+</html>
+
+```
 
 
 ## Node.js
+Node.js was one of the most useful tools available to me while developing Javascript programs. Node.js is an open-source Javascript runtime environment. Using node you can display results to the terminal just like you would see using Java or Python.  Node simplified testing by allowing testing to be done without implementing my code into HTML. This is especially useful as Javascript does not have a built-in run time environment with that language like Java and Python do.
 
 
 # Supported Paradigms
@@ -95,6 +113,7 @@ exampleArray.splice(2, 1); // Removes 3 from the Array
 Image Source: https://ultimatecourses.com/blog/an-introduction-to-javascript
 
 ## Object-Oriented
+Object-oriented programming is heavily used within Javascript, but not quite in the same way as it is in other languages like Java.
 
 ## Functional
 
