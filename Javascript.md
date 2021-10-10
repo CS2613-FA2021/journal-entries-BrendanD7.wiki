@@ -106,6 +106,30 @@ HTML or (Hypertext Markup Language) is a standardized Markup language that makes
 ## Node.js
 Node.js was one of the most useful tools available to me while developing Javascript programs. Node.js is an open-source Javascript runtime environment. Using node you can display results to the terminal just like you would see using Java or Python.  Node simplified testing by allowing testing to be done without implementing my code into HTML. This is especially useful as Javascript does not have a built-in run time environment with that language like Java and Python do.
 
+## Other Data Structures
+There are plenty of useful data structures in Javascript I never found myself using for the assignment, but they would definitely be useful for a wide variety of programs. A lot of these data structures are also in Java, where I did actually use them a fair bit. Examples of these structures include Linked Lists, Binary Trees, Stacks/Queues and HashTables. It is important to note that these are not built in features in Javascript, instead they are created by the programmer.
+
+### Linked Lists
+Linked Lists operate similar to arrays, where each "Node" represents a different element in the list. Each node contains the information on the assigned element, a forward position and a backwards position if the Linked list is a Doubly Linked List. Linked lists are particularly useful when you do not know how much space you will need for a list, like if the list is likely to keep expanding or decreasing in size over time. For example, A store could use a linked list to contain the data related to their inventory. Linked lists are useful due to their fast speeds, where inserting/deleting elements is O(1), retrieving elements from the head or tail of the list is O(1) and retrieving from the middle of the list is O(N). Data management is made easy with a linked list, and also fast. Some disadvantages to Linked lists include a large amount of memory usage, and overall complicated code to implement them.
+
+![](https://i1.wp.com/learnersbucket.com/wp-content/uploads/2019/08/Double-linked-list-in-Javascript-1.png?w=768&ssl=1)
+
+Image Source: https://learnersbucket.com/tutorials/data-structures/doubly-linked-list-implementation-in-javascript/
+
+### Binary Trees
+Binary Trees are a non-linear data structure used to represent data similar to a linked list. Each Node in a binary tree has the Information related to the element, as well as a "left" and "right" position marker. Binary trees are sorted from left to right, for example, left being the lowest value in the node, and the node increasing in value as you travel along the tree to the right. Binary Trees are useful when it comes to data management as well, as they are very fast and versatile. Their disadvantages include the complexity in implementing trees, and elements within a binary tree have to be able to share a less-than/greater-than relationship to be used in a tree.
+
+![](https://res.cloudinary.com/practicaldev/image/fetch/s--hLa-0xfp--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/s3h65yq1qwkciff5nwf1.png)
+
+Image Source: https://dev.to/thevenicelive/binary-tree-in-javascript-2n92
+
+### Stacks/Queues
+Stacks and Queues operate similar to how they do in Java. Stacks are a linear data structure that follow a last in, first out principle. Meaning when you add an element to a stack, it is added to the top, and if you remove an element from the stack, it also removes from the top. Stacks are an alternative to arrays. Adding elements to stacks is very quick O(1), and so is removing the top element. But removing an element that is not in the top of the stock is slower, O(N). Stacks are useful for implementing backtracking algorithms
+Queues follow a first in, first out principle. Queues are like linked lists in their structure, but operate similiarly to stacks. They are useful for storing data quickly, to be retrieved later for use in a more comprehensive algorithm.
+
+### Hashtables 
+Hashtables are very similar to dictionaries in Python. Their structure consists of Key:Value pairs in each element of the array.
+
 
 # Supported Paradigms
 ![](https://ultimatecourses.com/assets/post/an-introduction-to-javascript/3-44dc5ec334b16422d5a8403559e8bf6eb11d4963eec71f9df955745ffc16360c.jpg)
@@ -116,6 +140,7 @@ Image Source: https://ultimatecourses.com/blog/an-introduction-to-javascript
 Object-oriented programming is heavily used within Javascript, but not quite in the same way as it is in other languages like Java.
 
 ## Functional
+Functional Programming is 
 
 ## Procedural
 
@@ -125,6 +150,11 @@ Object-oriented programming is heavily used within Javascript, but not quite in 
 
 ## Web Development
 Javascript is one of the most popular languages to use for website development. Javascript helps to make websites more dynamic, adding features that help to increase the uses of the website. Javascript is a popular language due to its quality, range of support, variability, and because it is simple and easy to learn.
+
+## Interpreted Language
+Similar to Python, Javascript is an interpreted language, meaning that instead of compiling like Java or C, the program is interpreted during the runtime. There are advantages to being an interpreted language, the biggest advantage is how much it simplifies the testing/debugging phase of programming. Since the program does not have to be recompiled to run again after a change, it is a lot easier to change a line of code and re-run the program again. Another advantage of Interpeted languages is the inclusion of features like dynamic typing, automatic memory management, and other useful features typically included in an interpreted language. However, there are disadvantages to not being compiled. The main issue with interpreting is the speed at which the program will start during runtime. If a program is already compiled, running it in the runtime environment happens very quickly, but if the program still has to be interpreted during the runtime this can slow down the program's start-up quite a bit.
+
+
 
 
 ## My Opinions On Javascript
