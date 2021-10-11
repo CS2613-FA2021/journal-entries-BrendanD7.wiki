@@ -1,7 +1,3 @@
-# **Javascript**
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/600px-JavaScript-logo.png)
-
-[Image Source](https://commons.wikimedia.org/wiki/File:JavaScript-logo.png)
 # _**Syntax and Semantics**_
 ![](https://venturebeat.com/wp-content/uploads/2018/01/javascript.jpg?w=750&strip=all)
 
@@ -34,7 +30,7 @@ Curly Braces are used to indicate the start and end of a function.  All code con
 
 
 ## Functions 
-Functions in Javascript serve the purpose of defining a block of code into a "Function", where you can call the block of code by calling on that function. ***** ADD TO THIS****** 
+Functions in Javascript serve the purpose of defining a block of code into a "Function", where you can call the block of code by calling on that function. Functions eliminate code complexity but assigning code to specific blocks that can be re-used within the program multiple times. In Javascript, functions make up a majority of the code, as well as there being expanded functionality to functions, such as classes, which are basically just special functions in Javascript. Functions are especially useful due to their re-usability. 
 Below is an example of defining a simple function in JavaScript
 ```Javascript
 function square(number)  {
@@ -115,29 +111,32 @@ HTML or (Hypertext Markup Language) is a standardized Markup language that makes
 ## Node.js
 Node.js was one of the most useful tools available to me while developing Javascript programs. Node.js is an open-source Javascript runtime environment. Using node you can display results to the terminal just like you would see using Java or Python.  Node simplified testing by allowing testing to be done without implementing my code into HTML. This is especially useful as Javascript does not have a built-in run time environment with that language like Java and Python do.
 
-## Other Data Structures
+# Other Data Structures
 There are plenty of useful data structures in Javascript I never found myself using for the assignment, but they would definitely be useful for a wide variety of programs. A lot of these data structures are also in Java, where I did actually use them a fair bit. Examples of these structures include Linked Lists, Binary Trees, Stacks/Queues, and HashTables. It is important to note that these are not built-in features in Javascript, instead, they are created by the programmer.
 
-### Linked Lists
+## Linked Lists
 Linked Lists operate similar to arrays, where each "node" represents a different element in the list. Each node contains the information on the assigned element, a forward position, and a backward position if the Linked list is a Doubly Linked List. Linked lists are particularly useful when you do not know how much space you will need for a list, like if the list is likely to keep expanding or decreasing in size over time. For example, A store could use a linked list to contain the data related to their inventory. Linked lists are useful due to their fast speeds, where inserting/deleting elements is O(1), retrieving elements from the head or tail of the list is O(1) and retrieving from the middle of the list is O(N). Data management is made easy with a linked list, and also fast. Some disadvantages to Linked lists include a large amount of memory usage and overall complicated code to implement them.
 
 ![](https://i1.wp.com/learnersbucket.com/wp-content/uploads/2019/08/Double-linked-list-in-Javascript-1.png?w=768&ssl=1)
 
 [Image Source](https://learnersbucket.com/tutorials/data-structures/doubly-linked-list-implementation-in-javascript/) 
 
-### Binary Trees
+## Binary Trees
 Binary Trees are a non-linear data structure used to represent data similar to a linked list. Each Node in a binary tree has the Information related to the element, as well as a "left" and "right" position marker. Binary trees are sorted from left to right, for example, left is the lowest value in the node, and the node increasing in value as you travel along the tree to the right. Binary Trees are useful when it comes to data management as well, as they are very fast and versatile. Their disadvantages include the complexity in implementing trees, and elements within a binary tree have to be able to share a less-than/greater-than relationship to be used in a tree.
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--hLa-0xfp--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/s3h65yq1qwkciff5nwf1.png)
 
 [Image Source](https://dev.to/thevenicelive/binary-tree-in-javascript-2n92) 
 
-### Stacks/Queues
+## Stacks/Queues
 Stacks and Queues operate similar to how they do in Java. Stacks are a linear data structure that follows a last-in, first-out principle. Meaning when you add an element to a stack, it is added to the top, and if you remove an element from the stack, it also removes it from the top. Stacks are an alternative to arrays. Adding elements to stacks is very quick O(1), and so is removing the top element. But removing an element that is not at the top of the stock is slower, O(N). Stacks are useful for implementing backtracking algorithms
 Queues follow a first-in, first-out principle. Queues are like linked lists in their structure but operate similarly to stacks. They are useful for storing data quickly, to be retrieved later for use in a more comprehensive algorithm.
 
-### Hashtables 
-Hashtables are very similar to dictionaries in Python. Their structure consists of Key:Value pairs in each element of the array.
+## Hashtables 
+Hashtables are very similar to dictionaries in Python. Their structure consists of Key:Value pairs in each element of the array. One of the main advantages to hash tables is the use of Keys. Keys are like a more useful index as they can be whatever the programmer wants them to be. Knowing specific keys makes it easy to search a hash table for specific values related to keys. Let's say a programmer makes a student grades application, where the key represents the student's name, and the value is the student's overall GPA. It is easy for a user to retrieve specific values for a name, where the hash table is searched using the name as the key. Hash Tables are very useful due to their quick searching, insertion, and deletion operations. With a range of time complexities of O(1) at best and O(n) at worst. A major issue with hash tables is collisions. This is when a hash table function maps two different keys with different values. We will bring this back to the example from above, let's say two students, both named Brendan Doucette, one has a GPA of 3.9 and the other has a GPA of 3.4. Hash tables can reach errors in these cases where there is overlap, however, this can be solved with some extra effort.
+
+## Disadvantages of Javascript Data Structures
+Javascript is a very minimal language, it does not have an extensive library or extensive list of features like Python does. You are given a lot of control over the program and how you want to define it yourself, but this leads to a lack of support for commonly used structures. Similar to Java, most Data structures are not pre-included in the language, and have to be developed by the user. Due to this, it can feel like Javascript is very minimal in features and support. In Python it was always helpful to find classes that can help execute a specific need in a program, due to Python's extensive library there's usually an easy solution to most problems. But in Javascript, it is up to the programmer to work around their solution. 
 
 
 # _**Supported Paradigms**_
@@ -146,14 +145,50 @@ Hashtables are very similar to dictionaries in Python. Their structure consists 
 [Image Source](https://ultimatecourses.com/blog/an-introduction-to-javascript)
 
 ## Object-Oriented
-Object-oriented programming is heavily used within Javascript, but not quite in the same way as it is in other languages like Java.
+Object-oriented programming is heavily used within Javascript, but not quite in the same way as it is in other languages like Java. In object-oriented programming, the programmer defines "objects". Objects typically contain a set of information related to the object, like a name and an age, and functions that can be used on instances of that object. An instance of the object is called on in the program to create an object of that type. Using the instance, the programmer can create new objects, use the methods from the object, and modify data from the object. Object-Oriented Programming is useful due to the reusability of objects, they can be applied to different programs if needed. Objects are easy to create and easy to modify, making them very useful to beginner programmers and experienced programmers alike. Object-Oriented programming is not a built-in feature in Javascript but it can still be used quite effectively in a program. Below is an example of an object being defined, as well as an instance of the object in action:
+
+```Javascript
+function Student(name, studentId) {
+    this.name = name;
+    this.studentId = studentId;
+    this.toString = function() {
+        console.log("Student[name=" + name + ", studentId=" + studentId + "]");
+    }
+}
+exampleStudent = new Student("Brendan Doucette", "3694084");
+exampleStudent.toString();
+```
+
 
 ## Functional
-Functional Programming is 
+Functional Programming is a declarative paradigm where the code of the program consists mostly of Pure Functions. A Pure Function is guaranteed to return the same result for a given input. A pure function can not be mutated, they are used to simply return a result for use in the program.  Functional programming is straightforward and useful for mathematical programs where you want consistent results. However functional Programming tends to be minimal and not very widespread due to its usually limited uses outside of mathematics.
+Below is a simple example of a functional program:
+
+```Javascript
+// Will always return the square of the given number
+function square(number) {
+    return number * number;
+}
+// Result will always equal 4 in this case.
+let result = square(2);
+```
 
 ## Procedural
+Procedural is an imperative paradigm where the program follows a step-wise procedure. It is built around the idea that programs are a set of instructions meant to be executed by the run time environment. Programs are split into sets of code called procedures. Each procedure is executed one after the other to complete the functionality of the program. An Example of a procedural program can be seen below:
 
-## Prototypal
+```Javascript
+class modifyName {
+    constructor(currentName) {
+        this.currentName = currentName;
+    }
+    changeName(newName) {
+        currentName = newName;
+    }
+    addInitial(initial) {
+        this.currentName = this.currentName +  " " + initial; 
+    }
+}
+```
 
 ## [Source For Paradigms Section](https://medium.com/@garrettmac/javascripts-3-major-paradigms-55b5e3b18b8c)
 
@@ -165,8 +200,6 @@ Javascript is one of the most popular languages to use for website development. 
 
 ## Interpreted Language
 Similar to Python, Javascript is an interpreted language, meaning that instead of compiling like Java or C, the program is interpreted during the runtime. There are advantages to being an interpreted language, the biggest advantage is how much it simplifies the testing/debugging phase of programming. Since the program does not have to be recompiled to run again after a change, it is a lot easier to change a line of code and re-run the program again. Another advantage of Interpreted languages is the inclusion of features like dynamic typing, automatic memory management, and other useful features typically included in an interpreted language. However, there are disadvantages to not being compiled. The main issue with interpreting is the speed at which the program will start during runtime. If a program is already compiled, running it in the runtime environment happens very quickly, but if the program still has to be interpreted during the runtime this can slow down the program's start-up quite a bit.
-
-
 
 
 ## My Opinions On Javascript
