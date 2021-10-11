@@ -1,7 +1,11 @@
-# Syntax and Semantics
+# **Javascript**
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/600px-JavaScript-logo.png)
+
+[Image Source](https://commons.wikimedia.org/wiki/File:JavaScript-logo.png)
+# _**Syntax and Semantics**_
 ![](https://venturebeat.com/wp-content/uploads/2018/01/javascript.jpg?w=750&strip=all)
 
-Image Source: https://venturebeat.com/2021/04/23/4-reasons-to-learn-machine-learning-with-javascript/
+[Image Source](https://venturebeat.com/2021/04/23/4-reasons-to-learn-machine-learning-with-javascript/) 
 
 ## Starting Thoughts
 Transitioning to Javascript will be more challenging for me than the transition to Python was. I have no experience in web development languages like Javascript. When transitioning to Python from Java I already understood how a program should operate, and how to structure my program. With Javascript program structure and the purpose the program serves are very different. The new algorithms in Javascript will be my biggest obstacle, but due to the similar syntax to Java, I should be able to jump straight into learning how to make a program.
@@ -24,6 +28,10 @@ let number = 2;
 var name2 = 'Doucette';
 var isFalse = false;
 ```
+
+## Curly Braces
+Curly Braces are used to indicate the start and end of a function.  All code containing the functionality of a function is held within curly braces from the start of the function to the end of the function. This is similar to Java where curly braces are used for a similar purpose, but more frequently. Curly braces are necessary for the interpreter and as such are needed for the program to function. Starting a function without curly braces to indicate the contents of the function will make the program fail during its runtime.
+
 
 ## Functions 
 Functions in Javascript serve the purpose of defining a block of code into a "Function", where you can call the block of code by calling on that function. ***** ADD TO THIS****** 
@@ -58,11 +66,12 @@ In Javascript, the user does not typically interact with a terminal. Javascript 
 ### Output to HTML Console
 ![](https://i.imgur.com/J886Nio.png)
 
+# [Source For Syntax and Semantics Section](https://www.w3schools.com/js/js_syntax.asp)
 
-# Data Structures and Libraries
+# _**Data Structures and Libraries**_
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--_nqttmjZ--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://cdn.hashnode.com/res/hashnode/image/upload/v1619611250125/8tZFEKg3Y.png)
 
-Image Source: https://dev.to/nehasoni__/7-javascript-data-structures-you-must-know-57ah
+[Image Source](https://dev.to/nehasoni__/7-javascript-data-structures-you-must-know-57ah) 
 
 ## Arrays
 Arrays in Javascript operate similar to how lists work in Python. An array is a list of objects, the objects in Javascript can be of any type. In a Javascript array, the contents can be String, Number, and object. You are not limited to a single type in an array, like in Java. This can be useful in many cases because you can have a multipurpose array, with numbers and strings contained in it, while in Java the array can only be strings, or only be integers. To define an array in Javascript Square Brackets are used to indicate the creation of an array. You can fill the array when it is created or add/remove elements later with methods like "splice" and "push". An element in an array is indexed by its position in the array, starting from 0, and increasing by 1 each element you move to the right. Below is an example of creating an array, as well as adding to it, removing an element, looping through the array, and printing it.
@@ -84,7 +93,7 @@ exampleArray.splice(2, 1); // Removes 3 from the Array
 ![](https://i.imgur.com/jpZmG2x.png)
 
 ## HTML
-HTML or (Hypertext Markup Language) is a standardized Markup language that makes up the front end of most websites. HTML is the framework that describes how a website should display text, images, interactivity, and more.  HTML consists of a set of markup symbols and codes that design the formatting of a web page. When it comes to specific commands, HTML is very limited, that's where javascript comes into play. Javascript is often used to design scripts for HTML web pages. Javascript code can be implemented as part of the HTML source code and allows for the web page to be interactive. Lets say we add a button to the page using HTML, and we implement a Javascript code that makes it so the webpage displays the word "Button Pressed" after the button is interacted with. This simple example is a basic representation of what Javascript is capable of in cooperation with HTML. Below Is an Example of basic HTML structure and implementing some Javascript code into the website.
+HTML or (Hypertext Markup Language) is a standardized Markup language that makes up the front end of most websites. HTML is the framework that describes how a website should display text, images, interactivity, and more.  HTML consists of a set of markup symbols and codes that design the formatting of a web page. When it comes to specific commands, HTML is very limited, that's where javascript comes into play. Javascript is often used to design scripts for HTML web pages. Javascript code can be implemented as part of the HTML source code and allows for the web page to be interactive. Let's say we add a button to the page using HTML, and we implement a Javascript code that makes it so the webpage displays the word "Button Pressed" after the button is interacted with. This simple example is a basic representation of what Javascript is capable of in cooperation with HTML. Below Is an Example of basic HTML structure and implementing some Javascript code into the website.
 ```HTML
 <!DOCTYPE html>
 <html lang="en">
@@ -107,34 +116,34 @@ HTML or (Hypertext Markup Language) is a standardized Markup language that makes
 Node.js was one of the most useful tools available to me while developing Javascript programs. Node.js is an open-source Javascript runtime environment. Using node you can display results to the terminal just like you would see using Java or Python.  Node simplified testing by allowing testing to be done without implementing my code into HTML. This is especially useful as Javascript does not have a built-in run time environment with that language like Java and Python do.
 
 ## Other Data Structures
-There are plenty of useful data structures in Javascript I never found myself using for the assignment, but they would definitely be useful for a wide variety of programs. A lot of these data structures are also in Java, where I did actually use them a fair bit. Examples of these structures include Linked Lists, Binary Trees, Stacks/Queues and HashTables. It is important to note that these are not built in features in Javascript, instead they are created by the programmer.
+There are plenty of useful data structures in Javascript I never found myself using for the assignment, but they would definitely be useful for a wide variety of programs. A lot of these data structures are also in Java, where I did actually use them a fair bit. Examples of these structures include Linked Lists, Binary Trees, Stacks/Queues, and HashTables. It is important to note that these are not built-in features in Javascript, instead, they are created by the programmer.
 
 ### Linked Lists
-Linked Lists operate similar to arrays, where each "Node" represents a different element in the list. Each node contains the information on the assigned element, a forward position and a backwards position if the Linked list is a Doubly Linked List. Linked lists are particularly useful when you do not know how much space you will need for a list, like if the list is likely to keep expanding or decreasing in size over time. For example, A store could use a linked list to contain the data related to their inventory. Linked lists are useful due to their fast speeds, where inserting/deleting elements is O(1), retrieving elements from the head or tail of the list is O(1) and retrieving from the middle of the list is O(N). Data management is made easy with a linked list, and also fast. Some disadvantages to Linked lists include a large amount of memory usage, and overall complicated code to implement them.
+Linked Lists operate similar to arrays, where each "node" represents a different element in the list. Each node contains the information on the assigned element, a forward position, and a backward position if the Linked list is a Doubly Linked List. Linked lists are particularly useful when you do not know how much space you will need for a list, like if the list is likely to keep expanding or decreasing in size over time. For example, A store could use a linked list to contain the data related to their inventory. Linked lists are useful due to their fast speeds, where inserting/deleting elements is O(1), retrieving elements from the head or tail of the list is O(1) and retrieving from the middle of the list is O(N). Data management is made easy with a linked list, and also fast. Some disadvantages to Linked lists include a large amount of memory usage and overall complicated code to implement them.
 
 ![](https://i1.wp.com/learnersbucket.com/wp-content/uploads/2019/08/Double-linked-list-in-Javascript-1.png?w=768&ssl=1)
 
-Image Source: https://learnersbucket.com/tutorials/data-structures/doubly-linked-list-implementation-in-javascript/
+[Image Source](https://learnersbucket.com/tutorials/data-structures/doubly-linked-list-implementation-in-javascript/) 
 
 ### Binary Trees
-Binary Trees are a non-linear data structure used to represent data similar to a linked list. Each Node in a binary tree has the Information related to the element, as well as a "left" and "right" position marker. Binary trees are sorted from left to right, for example, left being the lowest value in the node, and the node increasing in value as you travel along the tree to the right. Binary Trees are useful when it comes to data management as well, as they are very fast and versatile. Their disadvantages include the complexity in implementing trees, and elements within a binary tree have to be able to share a less-than/greater-than relationship to be used in a tree.
+Binary Trees are a non-linear data structure used to represent data similar to a linked list. Each Node in a binary tree has the Information related to the element, as well as a "left" and "right" position marker. Binary trees are sorted from left to right, for example, left is the lowest value in the node, and the node increasing in value as you travel along the tree to the right. Binary Trees are useful when it comes to data management as well, as they are very fast and versatile. Their disadvantages include the complexity in implementing trees, and elements within a binary tree have to be able to share a less-than/greater-than relationship to be used in a tree.
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--hLa-0xfp--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/s3h65yq1qwkciff5nwf1.png)
 
-Image Source: https://dev.to/thevenicelive/binary-tree-in-javascript-2n92
+[Image Source](https://dev.to/thevenicelive/binary-tree-in-javascript-2n92) 
 
 ### Stacks/Queues
-Stacks and Queues operate similar to how they do in Java. Stacks are a linear data structure that follow a last in, first out principle. Meaning when you add an element to a stack, it is added to the top, and if you remove an element from the stack, it also removes from the top. Stacks are an alternative to arrays. Adding elements to stacks is very quick O(1), and so is removing the top element. But removing an element that is not in the top of the stock is slower, O(N). Stacks are useful for implementing backtracking algorithms
-Queues follow a first in, first out principle. Queues are like linked lists in their structure, but operate similiarly to stacks. They are useful for storing data quickly, to be retrieved later for use in a more comprehensive algorithm.
+Stacks and Queues operate similar to how they do in Java. Stacks are a linear data structure that follows a last-in, first-out principle. Meaning when you add an element to a stack, it is added to the top, and if you remove an element from the stack, it also removes it from the top. Stacks are an alternative to arrays. Adding elements to stacks is very quick O(1), and so is removing the top element. But removing an element that is not at the top of the stock is slower, O(N). Stacks are useful for implementing backtracking algorithms
+Queues follow a first-in, first-out principle. Queues are like linked lists in their structure but operate similarly to stacks. They are useful for storing data quickly, to be retrieved later for use in a more comprehensive algorithm.
 
 ### Hashtables 
 Hashtables are very similar to dictionaries in Python. Their structure consists of Key:Value pairs in each element of the array.
 
 
-# Supported Paradigms
+# _**Supported Paradigms**_
 ![](https://ultimatecourses.com/assets/post/an-introduction-to-javascript/3-44dc5ec334b16422d5a8403559e8bf6eb11d4963eec71f9df955745ffc16360c.jpg)
 
-Image Source: https://ultimatecourses.com/blog/an-introduction-to-javascript
+[Image Source](https://ultimatecourses.com/blog/an-introduction-to-javascript)
 
 ## Object-Oriented
 Object-oriented programming is heavily used within Javascript, but not quite in the same way as it is in other languages like Java.
@@ -146,15 +155,25 @@ Functional Programming is
 
 ## Prototypal
 
-# Under the Hood
+## [Source For Paradigms Section](https://medium.com/@garrettmac/javascripts-3-major-paradigms-55b5e3b18b8c)
+
+
+# **_Under the Hood_**
 
 ## Web Development
 Javascript is one of the most popular languages to use for website development. Javascript helps to make websites more dynamic, adding features that help to increase the uses of the website. Javascript is a popular language due to its quality, range of support, variability, and because it is simple and easy to learn.
 
 ## Interpreted Language
-Similar to Python, Javascript is an interpreted language, meaning that instead of compiling like Java or C, the program is interpreted during the runtime. There are advantages to being an interpreted language, the biggest advantage is how much it simplifies the testing/debugging phase of programming. Since the program does not have to be recompiled to run again after a change, it is a lot easier to change a line of code and re-run the program again. Another advantage of Interpeted languages is the inclusion of features like dynamic typing, automatic memory management, and other useful features typically included in an interpreted language. However, there are disadvantages to not being compiled. The main issue with interpreting is the speed at which the program will start during runtime. If a program is already compiled, running it in the runtime environment happens very quickly, but if the program still has to be interpreted during the runtime this can slow down the program's start-up quite a bit.
+Similar to Python, Javascript is an interpreted language, meaning that instead of compiling like Java or C, the program is interpreted during the runtime. There are advantages to being an interpreted language, the biggest advantage is how much it simplifies the testing/debugging phase of programming. Since the program does not have to be recompiled to run again after a change, it is a lot easier to change a line of code and re-run the program again. Another advantage of Interpreted languages is the inclusion of features like dynamic typing, automatic memory management, and other useful features typically included in an interpreted language. However, there are disadvantages to not being compiled. The main issue with interpreting is the speed at which the program will start during runtime. If a program is already compiled, running it in the runtime environment happens very quickly, but if the program still has to be interpreted during the runtime this can slow down the program's start-up quite a bit.
 
 
 
 
 ## My Opinions On Javascript
+
+# _**Additional Resources**_
+[Asynchronous Functions](https://javascript.info/async-await)
+
+[Creating Objects](https://www.w3schools.com/js/js_object_definition.asp)
+
+[Javascript Tutorial](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
