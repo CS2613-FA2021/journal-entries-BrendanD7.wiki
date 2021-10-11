@@ -195,6 +195,10 @@ class modifyName {
 
 # **_Under the Hood_**
 
+![](https://www.ipointsystems.com/cms-media/images/blog/february-2015/1jsunderthehood.jpg)
+
+[Image Source](https://www.ipointsystems.com/blog/2015/february/javascript-under-the-hood)
+
 ## Web Development
 Javascript is one of the most popular languages to use for website development. Javascript helps to make websites more dynamic, adding features that help to increase the uses of the website. Javascript is a popular language due to its quality, range of support, variability, and because it is simple and easy to learn.
 
