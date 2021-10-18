@@ -52,6 +52,36 @@ class Point() {
 }
 ```
 
+## HTTP Requests
+HTTP Requests are a useful feature in Javascript that allows a program to request data from a website API. HTTP Requests are made by clients to a server, using the clients API key which is unique to them. API keys are important to preventing cyber attacks such as Denial of Service attacks which have been popular in recent years. An HTTP request requires specific syntax to access a database, and the returned value from the request will usually be in the form of a JSON object. JSON or (Javascript Object Notation) is a data structure used mostly for transmitting data in web applications, they tend to be very large and contain several arrays and dictionaries. You can enter specific lines of code to retrieve specific data from a JSON output for use in a program, such as the name of a movie, or the cast members. HTTP Requests are useful to retrieve data from remote servers, for more practical applications, but they tend to have limitations in usage. In my case, the website we used for class limits free users to 500 requests per month, which limits practical capabilities of using HTTP requests for larger systems but allowed us to make the program we needed and test it. Below is an example of an XMLHTTP request to the IMBb API that I used for my assignment, with my API key removed and a variable representing a title name:
+
+```Javascript
+function findTitle(titleName) {
+    const data = null;
+    const xhr = new XMLHttpRequest();
+    xhr.withCredentials = true;
+
+    xhr.addEventListener("readystatechange", function () {
+        if (this.readyState === this.DONE) {
+            const resObj = JSON.parse(this.responseText);
+            let storedID = resObj.d[0].id;
+            let storedName = resObj.d[0].l;
+            console.log("ID: " + storedID + " Name: " + storedName)
+        }
+        result = [storedID, storedName];
+        return result;
+    });
+    
+    xhr.open("GET", "https://imdb8.p.rapidapi.com/auto-complete?q=" + titleName);
+    xhr.setRequestHeader("x-rapidapi-host", "imdb8.p.rapidapi.com");
+    xhr.setRequestHeader("x-rapidapi-key", apikey);
+
+    xhr.send(data);
+};
+```
+
+[Source For IMDb API](https://rapidapi.com/apidojo/api/imdb8/)
+[Working With JSON Objects](https://www.w3schools.com/js/js_json_objects.asp)
 
 ## Output in Javascript
 In Javascript, the user does not typically interact with a terminal. Javascript usually operates on behind-the-scenes code, that is used in a format such as an HTML website. Though there is a console within HTML websites to display information, and information can also be viewed with extensions like Node.js which displays the output in the terminal just like java would. Below there is an example of the HTML console as well as a test run of Node on the same test case. As seen in the images the output to Node is a lot more natural, and a lot less work to access as you do not have to create an HTML file to run the website where you will access the console. Node is my preferred method for testing outputs.
@@ -200,13 +230,37 @@ class modifyName {
 [Image Source](https://www.ipointsystems.com/blog/2015/february/javascript-under-the-hood)
 
 ## Web Development
-Javascript is one of the most popular languages to use for website development. Javascript helps to make websites more dynamic, adding features that help to increase the uses of the website. Javascript is a popular language due to its quality, range of support, variability, and because it is simple and easy to learn.
+Javascript is one of the most popular languages to use for website development. Javascript helps to make websites more dynamic, adding features that help to increase the uses of the website. Javascript is a popular language due to its quality, range of support, variability, and because it is simple and easy to learn. Another factor that leads to its popularity in web development is due to Javascript being a server-side language, that specializes in web development natively. 
+
 
 ## Interpreted Language
 Similar to Python, Javascript is an interpreted language, meaning that instead of compiling like Java or C, the program is interpreted during the runtime. There are advantages to being an interpreted language, the biggest advantage is how much it simplifies the testing/debugging phase of programming. Since the program does not have to be recompiled to run again after a change, it is a lot easier to change a line of code and re-run the program again. Another advantage of Interpreted languages is the inclusion of features like dynamic typing, automatic memory management, and other useful features typically included in an interpreted language. However, there are disadvantages to not being compiled. The main issue with interpreting is the speed at which the program will start during runtime. If a program is already compiled, running it in the runtime environment happens very quickly, but if the program still has to be interpreted during the runtime this can slow down the program's start-up quite a bit.
 
+## Memory Management
+Javascript has manual memory management. Javascript automatically allocates and frees memory when objects are created or destroyed.  This process is similar to how Python handles memory management, with automatic memory allocation and "Garbage Collection".  Having automatic memory management is definitely a lot simpler than manual memory management, as seen in other languages like C++, but it provides users with a lot fewer options, and efficiency can be impacted if the memory is not optimized by Javascript.  
+
+## Overall Advantages and Disadvantages of Javascript
+Over the course of this wiki I mentioned many advantages and disadvantages to Javascript, below is a list of the most important.
+
+Advantages:
+* Easy to Learn, Simple Syntax and Program Structure
+* Good implementation with HTML 
+* Cross-Platform
+* Popular Language, Lots of online tools, and support
+* Extended website functionalities
+* One of the fastest Dynamic Languages
+
+Disadvantages:
+* Only Supports single Inheritance
+* Open-Source, Code is visible to users on HTML. This can be both a good and a bad thing, as open-source allows 
+  other users to build upon your code, but also compromises security
+* No Default Terminal Output, Node.js, or HTML needed to test functionality
+* Not as much control as languages like C++
+* No Direct Access to the operating system it is running on
+
 
 ## My Opinions On Javascript
+Javascript was a lot tougher to learn for me than Python was. This is mostly due to the more theoretical aspects of Javascript, and its implementation with HTTP requests and Asynchronous functions, which were tough for me to understand at first. I personally am not very interested in Javascript as I do not have much interest in web development, but having the opportunity to get a start in the language in case I ever need it in the future is important. I personally also implement a lot of user input and interfacing into my programs, this is quite difficult in Javascript, one of the main things I enjoyed with Python previously was how easy it was to implement plenty of user input and interfacing, this being a lot more difficult in Javascript was an aspect that turned me off of the language at the start. 
 
 # _**Additional Resources**_
 [Asynchronous Functions](https://javascript.info/async-await)
@@ -214,3 +268,9 @@ Similar to Python, Javascript is an interpreted language, meaning that instead o
 [Creating Objects](https://www.w3schools.com/js/js_object_definition.asp)
 
 [Javascript Tutorial](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
+
+[Javascript Under The Hood](https://javascript.plainenglish.io/a-beginners-guide-to-javascript-under-the-hood-bc60fc352163)
+
+[Course Textbook](https://eloquentjavascript.net/)
+
+[Unit Testing ](https://zetcode.com/javascript/jest/)
