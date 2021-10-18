@@ -274,3 +274,5 @@ Javascript was a lot tougher to learn for me than Python was. This is mostly due
 [Course Textbook](https://eloquentjavascript.net/)
 
 [Unit Testing ](https://zetcode.com/javascript/jest/)
+
+[General Error Debugging ](https://stackoverflow.com/)
