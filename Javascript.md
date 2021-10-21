@@ -1,4 +1,4 @@
-# _**Syntax and Semantics**_
+# 🖩 _**Syntax and Semantics**_  
 ![](https://venturebeat.com/wp-content/uploads/2018/01/javascript.jpg?w=750&strip=all)
 
 [Image Source](https://venturebeat.com/2021/04/23/4-reasons-to-learn-machine-learning-with-javascript/) 
@@ -94,7 +94,7 @@ In Javascript, the user does not typically interact with a terminal. Javascript 
 
 # [Source For Syntax and Semantics Section](https://www.w3schools.com/js/js_syntax.asp)
 
-# _**Data Structures and Libraries**_
+# 📈 _**Data Structures and Libraries**_
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--_nqttmjZ--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://cdn.hashnode.com/res/hashnode/image/upload/v1619611250125/8tZFEKg3Y.png)
 
 [Image Source](https://dev.to/nehasoni__/7-javascript-data-structures-you-must-know-57ah) 
@@ -169,7 +169,7 @@ Hashtables are very similar to dictionaries in Python. Their structure consists 
 Javascript is a very minimal language, it does not have an extensive library or extensive list of features like Python does. You are given a lot of control over the program and how you want to define it yourself, but this leads to a lack of support for commonly used structures. Similar to Java, most Data structures are not pre-included in the language, and have to be developed by the user. Due to this, it can feel like Javascript is very minimal in features and support. In Python it was always helpful to find classes that can help execute a specific need in a program, due to Python's extensive library there's usually an easy solution to most problems. But in Javascript, it is up to the programmer to work around their solution. 
 
 
-# _**Supported Paradigms**_
+# ⌨️ _**Supported Paradigms**_
 ![](https://ultimatecourses.com/assets/post/an-introduction-to-javascript/3-44dc5ec334b16422d5a8403559e8bf6eb11d4963eec71f9df955745ffc16360c.jpg)
 
 [Image Source](https://ultimatecourses.com/blog/an-introduction-to-javascript)
@@ -223,7 +223,7 @@ class modifyName {
 ## [Source For Paradigms Section](https://medium.com/@garrettmac/javascripts-3-major-paradigms-55b5e3b18b8c)
 
 
-# **_Under the Hood_**
+# 🚗 **_Under the Hood_**
 
 ![](https://www.ipointsystems.com/cms-media/images/blog/february-2015/1jsunderthehood.jpg)
 
