@@ -7,7 +7,7 @@
 Transitioning to Javascript will be more challenging for me than the transition to Python was. I have no experience in web development languages like Javascript. When transitioning to Python from Java I already understood how a program should operate, and how to structure my program. With Javascript program structure and the purpose the program serves are very different. The new algorithms in Javascript will be my biggest obstacle, but due to the similar syntax to Java, I should be able to jump straight into learning how to make a program.
 
 ## Similarities to other Languages
-Semi-Colons make a return from Java in Javascript, But with a catch, they are not actually needed for a program. In Javascript Semi-Colons are completely optional and serve no purpose to the program itself, they are included only to make the code more readable. Because of this, it is best practice to include semi-colons as the end of lines just like you would do in Java to be consistent, as well as making the code easier to read. 
+Semi-Colons make a return from Java in Javascript, But with a catch, they are not actually needed for a program. In Javascript Semi-Colons are completely optional, they are included only to make the code more readable. Because of this, it is best practice to include semi-colons as the end of lines just like you would do in Java to be consistent, as well as make the code easier to read. 
 The syntax in Javascript contains some similarities to Java. For example, curly braces are used for code blocks, boolean methods and loops are indicated the same: (if, else, while, for). Below is an example comparing some syntax between Javascript and Java, With Javascript on Top and Java on the bottom:
 
 ![](https://i.imgur.com/YoZPxvl.png)
@@ -30,7 +30,7 @@ Curly Braces are used to indicate the start and end of a function.  All code con
 
 
 ## Functions 
-Functions in Javascript serve the purpose of defining a block of code into a "Function", where you can call the block of code by calling on that function. Functions eliminate code complexity but assigning code to specific blocks that can be re-used within the program multiple times. In Javascript, functions make up a majority of the code, as well as there being expanded functionality to functions, such as classes, which are basically just special functions in Javascript. Functions are especially useful due to their re-usability. 
+Functions in Javascript serve the purpose of defining a block of code into a "Function", where you can call the block of code by calling on that function. Functions eliminate code complexity but assign code to specific blocks that can be re-used within the program multiple times. In Javascript, functions make up a majority of the code, as well as there being expanded functionality to functions, such as classes, which are basically just special functions in Javascript. Functions are especially useful due to their re-usability. 
 Below is an example of defining a simple function in JavaScript
 ```Javascript
 function square(number)  {
