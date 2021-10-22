@@ -152,7 +152,7 @@ Linked Lists operate similar to arrays, where each "node" represents a different
 [Image Source](https://learnersbucket.com/tutorials/data-structures/doubly-linked-list-implementation-in-javascript/) 
 
 ## Binary Trees
-Binary Trees are a non-linear data structure used to represent data similar to a linked list. Each Node in a binary tree has the Information related to the element, as well as a "left" and "right" position marker. Binary trees are sorted from left to right, for example, left is the lowest value in the node, and the node increasing in value as you travel along the tree to the right. Binary Trees are useful when it comes to data management as well, as they are very fast and versatile. Their disadvantages include the complexity in implementing trees, and elements within a binary tree have to be able to share a less-than/greater-than relationship to be used in a tree.
+Binary Trees are a non-linear data structure used to represent data similar to a linked list. Each Node in a binary tree has the Information related to the element, as well as a "left" and "right" position marker. Binary trees are sorted from left to right, for example, left is the lowest value in the node, and the node increases in value as you travel along the tree to the right. Binary Trees are useful when it comes to data management as well, as they are very fast and versatile. Their disadvantages include the complexity in implementing trees, and elements within a binary tree have to be able to share a less-than/greater-than relationship to be used in a tree.
 
 ![](https://res.cloudinary.com/practicaldev/image/fetch/s--hLa-0xfp--/c_limit%2Cf_auto%2Cfl_progressive%2Cq_auto%2Cw_880/https://thepracticaldev.s3.amazonaws.com/i/s3h65yq1qwkciff5nwf1.png)
 
@@ -204,21 +204,8 @@ let result = square(2);
 ```
 
 ## Procedural
-Procedural is an imperative paradigm where the program follows a step-wise procedure. It is built around the idea that programs are a set of instructions meant to be executed by the run time environment. Programs are split into sets of code called procedures. Each procedure is executed one after the other to complete the functionality of the program. An Example of a procedural program can be seen below:
+Procedural is an imperative paradigm where the program follows a step-wise procedure. It is built around the idea that programs are a set of instructions meant to be executed by the run time environment. Programs are split into sets of code called procedures. Each procedure is executed one after the other to complete the functionality of the program. Procedural Development can be useful for web development, where the website usually performs set actions, one after the other. Procedural Programming is prone to errors, and code is not reusable, making it a difficult paradigm to work with for many types of projects.
 
-```Javascript
-class modifyName {
-    constructor(currentName) {
-        this.currentName = currentName;
-    }
-    changeName(newName) {
-        currentName = newName;
-    }
-    addInitial(initial) {
-        this.currentName = this.currentName +  " " + initial; 
-    }
-}
-```
 
 ## [Source For Paradigms Section](https://medium.com/@garrettmac/javascripts-3-major-paradigms-55b5e3b18b8c)
 
