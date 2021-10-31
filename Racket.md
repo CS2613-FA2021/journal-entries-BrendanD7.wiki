@@ -83,7 +83,7 @@ Slideshow specializes in creating slide presentations. Using a Racket to create 
 
 [Source for Slideshow](https://docs.racket-lang.org/slideshow/)
 
-## [https://beautifulracket.com/explainer/data-structures.html](Source for Data-Structures)
+## [Source for Data Structures](https://beautifulracket.com/explainer/data-structures.html)
 
 # _**Supported Paradigms**_
 
