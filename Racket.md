@@ -1,6 +1,8 @@
-# _**Introduction to Racket**_
+![](https://racket-lang.org/img/racket-logo.svg)
 
-## **Introduction to Racket**
+[Image Source](https://racket-lang.org/)
+
+# **Introduction to Racket**
 Racket is a language that originates from the Scheme dialect of Lisp. Lisp is one of the oldest high-level functional languages so there is a lot of history behind it. Racket's first release was in 1995 and has retained support since then. The racket platform released by the developers includes DrRacket, an IDE for use to program using Racket, though Racket can be run from a terminal, DrRacket includes plenty of worthwhile features. Racket is a functional language, as well as being interpreted at runtime.
 
 ## **Starting Thoughts**
@@ -8,9 +10,10 @@ Out of the languages we've done in this course, Racket will be the most unique L
 
 # _**Syntax and Semantics**_
 
-![](https://racket-lang.org/img/big-macros-class.png)
+![](https://miro.medium.com/max/1400/1*kTeOHJWyLhInAWW7Qg_9HQ.jpeg)
 
-[Image Source](https://racket-lang.org/)
+[Image Source](https://levelup.gitconnected.com/an-introduction-to-sliding-window-algorithms-5533c4fe1cc7)
+
 
 ## **Basic Syntax**
 One of the first things someone learning Racket will take notice of is the use of brackets for code. In Racket, code is surrounded by brackets. You can call on variables, or numbers without the need for brackets but for function definition and function use, the code is surrounded by brackets. Either round brackets or square brackets can be used, with the convention of square brackets being used for conditional statements.
@@ -29,19 +32,23 @@ Among the languages we have learned so far, Racket is the most unique in terms o
 * Rationals: Representing Rationals, like 1/2
 * Complex Numbers: Complex numbers like 1+2i
 
+[Source for Data Types](https://docs.racket-lang.org/guide/datatypes.html)
+
 ## Arithmetic Operators
 Racket includes plenty of built-in arithmetic functions. The operators are used to perform mathematical functions. Below is a list of some commonly used arithmetic operators:
-* `+`   Performs Addition on the given numbers
-* `-`   Performs Subtraction on the given numbers
-* `*`   Performs multiplication on the given numbers
-* `/`   Performs division on the given numbers
-* `abs` Returns the absolute value of a number
+* `+`    Performs Addition on the given numbers
+* `-`    Performs Subtraction on the given numbers
+* `*`    Performs multiplication on the given numbers
+* `/`    Performs division on the given numbers
+* `expt` Performs an exponent operation of the given numbers
+* `abs`  Returns the absolute value of a number
 
 ### Trigonometric Operators
 Racket includes a number of trigonometric functions, these can be used to compute a variety of trigonometric functions. Below is a list of commonly used trigonometric operators:
 * `sin` `cos` `tan`     Computes the sin,cos, or tan of given numbers in radians
 * `asin` `acos` `atan`  Computes the angle of the given numbers in radians
 
+[Source for Arithmetic](https://docs.racket-lang.org/reference/generic-numbers.html#%28part._.Arithmetic%29)
 
 ## Defining Variables
 The define keyword in Racket is used to define variables. Variable definition is pretty simple and just like Python and Javascript, it automatically declares the variable type when you assign it. To define a variable, the code is surrounded by brackets. Then the code starts with the keyword define, then the variable name, then the variable value.
@@ -65,6 +72,8 @@ Here is an example of declaring a function in Racket, and calling on it:
 (area 4)
 ```
 
+[Source for Lambda Functions](https://docs.racket-lang.org/guide/lambda.html)
+
 ## Conditional Statements
 Conditional statements in Racket use the keywords "cond" and "if". Conditionals are used to determine the outcome of a statement based on a set of conditions. The usual format for conditional statements is as follow:
 * `(cond [Condition 1] [condition 2] [condition n])`
@@ -73,15 +82,21 @@ Conditional statements in Racket use the keywords "cond" and "if". Conditionals 
 ## **Recursion**
 Recursion is very useful in Racket. Recursion is the act of calling on a function repeatedly until the function reaches a specific case, known as the "Base Case", where after reaching this the function returns a result. Since Racket is a functional language, Recursion is useful due to it not requiring a mutable state. Functional Programming avoids mutable states, thus loops are usually avoided.
 
-[Source for Lambda Functions](https://docs.racket-lang.org/guide/lambda.html)
+[Source for Recursion](https://beautifulracket.com/explainer/recursion.html)
 
 # [Source for Racket Syntax Section](https://learnxinyminutes.com/docs/racket/)
  
 
 # _**Data Structures and Libraries**_
 
+![](https://i.imgur.com/1tM6aWT.png)
+
+[Image Source](https://beautifulracket.com/explainer/data-structures.html)
+
 ## Pairs
-Pairs hold two values
+Pairs hold two values of any type. Once a pair is declared, it is immutable, meaning the elements are constant. As such, pairs are declared as constants. Outside of the rare case where there are only 2 values assigned to a structure, pairs do not have much use, often a list is a better alternative even if you expect to only have 2 elements. 
+Here is an example of a pair declaration:
+`(cons 12 24)`
 
 ## Lists
 A list can contain any number of values. The values in a list do not have to be a specific type. Lists are useful for storing data that will either be used by a function or was returned by a function. Lists can be created as follows: 
@@ -95,8 +110,9 @@ Lists have many built-in features such as:
 * `remove` Removes a given element from a list
 
 ## Hash Tables
+Hash tables in Racket operate similarly to other languages. A hash table maps each of its keys to a single value. Keys and values can be of any data type. This can be useful for creating structures where there will be elements of many different types. Hash tables are indexed by their keys. A hashtable is also mutable.
 
-## Vectors
+### [Source for Data Structures](https://beautifulracket.com/explainer/data-structures.html)
 
 ## **DrRacket**
 DrRacket is the pre-included IDE for use with Racket. DrRacket includes a terminal for Racket output, a debugger, a syntax checker, and support for various Racket features. Having a preinstalled IDE with the developer's backing is great because if anyone knows how a Racket IDE should work, it would be the Racket creators. The inclusion of DrRacket is helpful as Racket is not a very popular language, so its support in other IDEs such as VSCode is not expansive.
@@ -106,8 +122,6 @@ DrRacket is very helpful, but I find that the IDE itself is not desirable to cod
 
 ### **DrRacket Window**
 ![](https://i.imgur.com/8Yx0GEf.png)
-
-
 
 ## **Included Libraries**
 Racket includes support for a variety of pre-included languages that serve multiple purposes. These languages are capable of carrying out separate functionalities within the Racket language. Languages are chosen in the first line of the program, where the syntax `#lang "LanguageName"` is used to indicate the Language to be used.  Additional languages and dialects can be added using a require statement, which usually follows the form: `(require (require languageName/DialectName))`. Languages can also be created by Racket users, for other Racket programmers to use.
@@ -124,14 +138,14 @@ Slideshow specializes in creating slide presentations. Using a Racket to create 
 
 [Source for Slideshow](https://docs.racket-lang.org/slideshow/)
 
-## [Source for Data Structures](https://beautifulracket.com/explainer/data-structures.html)
-
 # _**Supported Paradigms**_
 
 ## Functional 
 
-##
+
 # _**Under the Hood**_
+
+![](https://biomedicalodyssey.blogs.hopkinsmedicine.org/files/2020/02/programming-code-window-GettyImages-1124838925_640.jpg)
 
 ## **#lang Line**
 The purpose of the Language Declaration serves is to indicate to Racket which reader the language should use to interpret the code. As such, the language must be the first line of code since everything afterward is passed through the reader that is chosen by the #lang line.
