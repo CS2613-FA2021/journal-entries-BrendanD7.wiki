@@ -1,5 +1,7 @@
 # _**Syntax and Semantics**_
 
+[Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-BrendanD7/wiki/Syntax-and-Semantics)
+
 ![](https://racket-lang.org/img/big-macros-class.png)
 
 [Image Source](https://racket-lang.org/)
