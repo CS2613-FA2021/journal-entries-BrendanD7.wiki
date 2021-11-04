@@ -1,16 +1,16 @@
-# _**Syntax and Semantics**_
+# _**Introduction to Racket**_
 
-[Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-BrendanD7/wiki/Syntax-and-Semantics)
-
-![](https://racket-lang.org/img/big-macros-class.png)
-
-[Image Source](https://racket-lang.org/)
+## **Introduction to Racket**
+Racket is a language that originates from the Scheme dialect of Lisp. Lisp is one of the oldest high-level functional languages so there is a lot of history behind it. Racket's first release was in 1995 and has retained support since then. The racket platform released by the developers includes DrRacket, an IDE for use to program using Racket, though Racket can be run from a terminal, DrRacket includes plenty of worthwhile features. Racket is a functional language, as well as being interpreted at runtime.
 
 ## **Starting Thoughts**
 Out of the languages we've done in this course, Racket will be the most unique Language to learn. Having done CS1003 in my first year of school, I did a course on MATLAB. Given that I have experience using functional, high-level languages, but compared to MATLAB, Racket is quite unique, with the use of Lamba functions and the often awkward program structure.
 
-## **Introduction to Racket**
-Racket is a language that originates from the Scheme dialect of Lisp. Lisp is one of the oldest high-level functional languages so there is a lot of history behind it. Racket's first release was in 1995 and has retained support since then. The racket platform released by the developers includes DrRacket, an IDE for use to program using Racket, though Racket can be run from a terminal, DrRacket includes plenty of worthwhile features. Racket is a functional language, as well as being interpreted at runtime.
+# _**Syntax and Semantics**_
+
+![](https://racket-lang.org/img/big-macros-class.png)
+
+[Image Source](https://racket-lang.org/)
 
 ## **Basic Syntax**
 One of the first things someone learning Racket will take notice of is the use of brackets for code. In Racket, code is surrounded by brackets. You can call on variables, or numbers without the need for brackets but for function definition and function use, the code is surrounded by brackets. Either round brackets or square brackets can be used, with the convention of square brackets being used for conditional statements.
@@ -20,7 +20,7 @@ The syntax is very simple in Racket, with most function names simply being the p
 Comments in Racket are indicated with semi-colons, which is weird coming from other languages which use semi-colons to indicate the end of a line. Block comments are indicated with #| to indicate the beginning, and |# to indicate the end of the comment, similar to "/** */" From java and Javascript. Block comments can span multiple lines and can also be nested. 
 
 ## **Data Types**
-Among the languages we have learned so far, Racket is the most unique in terms of its data types. Racket supports most of the usual types of data but also includes support for machine languages, like binary and hexadecimal. The data types in Racket are as follows:
+Among the languages we have learned so far, Racket is the most unique in terms of its data types. Racket supports most of the usual types of data but also includes support for machine languages, like binary and hexadecimal. The data types in Racket include but is not limited to:
 * Integers: Representing Integers
 * Binary: Binary Numbers like b111, which evaluates to 7
 * Octal: Octal Numbers like o111, which evaluates to 73
@@ -29,7 +29,21 @@ Among the languages we have learned so far, Racket is the most unique in terms o
 * Rationals: Representing Rationals, like 1/2
 * Complex Numbers: Complex numbers like 1+2i
 
-## **Define Keyword**
+## Arithmetic Operators
+Racket includes plenty of built-in arithmetic functions. The operators are used to perform mathematical functions. Below is a list of some commonly used arithmetic operators:
+* `+`   Performs Addition on the given numbers
+* `-`   Performs Subtraction on the given numbers
+* `*`   Performs multiplication on the given numbers
+* `/`   Performs division on the given numbers
+* `abs` Returns the absolute value of a number
+
+### Trigonometric Operators
+Racket includes a number of trigonometric functions, these can be used to compute a variety of trigonometric functions. Below is a list of commonly used trigonometric operators:
+* `sin` `cos` `tan`     Computes the sin,cos, or tan of given numbers in radians
+* `asin` `acos` `atan`  Computes the angle of the given numbers in radians
+
+
+## Defining Variables
 The define keyword in Racket is used to define variables. Variable definition is pretty simple and just like Python and Javascript, it automatically declares the variable type when you assign it. To define a variable, the code is surrounded by brackets. Then the code starts with the keyword define, then the variable name, then the variable value.
 
 Here is an example of declaring a variable: 
@@ -51,8 +65,13 @@ Here is an example of declaring a function in Racket, and calling on it:
 (area 4)
 ```
 
+## Conditional Statements
+Conditional statements in Racket use the keywords "cond" and "if". Conditionals are used to determine the outcome of a statement based on a set of conditions. The usual format for conditional statements is as follow:
+* `(cond [Condition 1] [condition 2] [condition n])`
+* `(if (< x y) #t #f))`
+
 ## **Recursion**
-Recursion is very useful in Racket. Recursion is the act of calling on a function repeatedly until the function reaches a specific case, known as the "Base Case", where after reaching this the function returns a result. Since Racket is a functional language, Recursion is useful due to it not requiring a mutable state. Functional Programming avoids mutable states, thus loops are not used due to their use of mutable states.
+Recursion is very useful in Racket. Recursion is the act of calling on a function repeatedly until the function reaches a specific case, known as the "Base Case", where after reaching this the function returns a result. Since Racket is a functional language, Recursion is useful due to it not requiring a mutable state. Functional Programming avoids mutable states, thus loops are usually avoided.
 
 [Source for Lambda Functions](https://docs.racket-lang.org/guide/lambda.html)
 
@@ -61,11 +80,29 @@ Recursion is very useful in Racket. Recursion is the act of calling on a functio
 
 # _**Data Structures and Libraries**_
 
+## Pairs
+Pairs hold two values
+
+## Lists
+A list can contain any number of values. The values in a list do not have to be a specific type. Lists are useful for storing data that will either be used by a function or was returned by a function. Lists can be created as follows: 
+``` Racket
+(define x '(1 2 "Hi"))	; Creates a variable x, With Elements 1 2 and "Hi"
+```
+Lists have many built-in features such as: 
+* `length` Returns the length of the list
+* `append` Allows for the addition of items to a list
+* `filter`  Filters out specific elements of the list based on a given condition
+* `remove` Removes a given element from a list
+
+## Hash Tables
+
+## Vectors
+
 ## **DrRacket**
 DrRacket is the pre-included IDE for use with Racket. DrRacket includes a terminal for Racket output, a debugger, a syntax checker, and support for various Racket features. Having a preinstalled IDE with the developer's backing is great because if anyone knows how a Racket IDE should work, it would be the Racket creators. The inclusion of DrRacket is helpful as Racket is not a very popular language, so its support in other IDEs such as VSCode is not expansive.
 
 ### **My nitpicks on DrRacket**
-DrRacket is very helpful, but I find that the IDE itself is not desirable to code in. Early on I found myself disliking the look of the window, with how bright it is, and the colors not contrasting in a desirable way. I also dislike how text is highlighted when you click on specific areas of text, where it randomly highlights the code block automatically and hides the text pointer that I wanted to see. I stuck with using DrRacket due to how much it assists in program creation, but my dislike for the visuals of it stuck with the entire time I worked with it.
+DrRacket is very helpful, but I find that the IDE itself is not desirable to code in. Early on I found myself disliking the look of the window, with how bright it is, and the colors not contrasting in a desirable way. I also dislike how text is highlighted when you click on specific areas of text, where it highlights the code block automatically and hides the text pointer that I wanted to see. I stuck with using DrRacket due to how much it assists in program creation, but my dislike for the visuals of it stuck with me the entire time I worked with it.
 
 ### **DrRacket Window**
 ![](https://i.imgur.com/8Yx0GEf.png)
@@ -73,15 +110,17 @@ DrRacket is very helpful, but I find that the IDE itself is not desirable to cod
 
 
 ## **Included Libraries**
-Racket includes support for a variety of pre-included languages that serve multiple purposes. These languages are capable of carrying out separate functionalities within the Racket language. Languages are chosen in the first line of the program, where the syntax #lang "LanguageName" is used to indicate the Language to be used. Specific dialects of a language can be chosen by adding "/DialectName" to the language declaration. The language declaration must be the first line of code in the program, though there can be empty lines before it if that is desired for whatever reason. Below are some examples of dialects that are included in Racket.
+Racket includes support for a variety of pre-included languages that serve multiple purposes. These languages are capable of carrying out separate functionalities within the Racket language. Languages are chosen in the first line of the program, where the syntax `#lang "LanguageName"` is used to indicate the Language to be used.  Additional languages and dialects can be added using a require statement, which usually follows the form: `(require (require languageName/DialectName))`. Languages can also be created by Racket users, for other Racket programmers to use.
+ 
+A Language declaration must be the first line of code, and extra language imports can be included after the initial language is chosen. Below are some examples of the Languages included in Racket.
 
 ### **#lang racket**
 Racket is the default language type for Racket. This language is used for Functional programs, usually in the form of scientific or mathematic uses.
 
 ### **#lang slideshow**
-Slideshow specializes in creating slide presentations. Using a Racket to create a slide show has many benefits, such as the use of figures and diagrams created in Racket. Unlike PowerPoint, creating slides using slideshow has no creation interface, the programmer instead creates the presentation from scratch. Slideshow also includes plenty of useful features for joining diagrams and images created in the program, as seen in question one of the red block assignment where we created a series of colored shapes using slideshow.
+Slideshow specializes in creating slide presentations. Using a Racket to create a slide show has many benefits, such as the use of figures and diagrams created in Racket. Unlike PowerPoint, creating slides using slideshow has no creation interface, the programmer instead creates the presentation from scratch. Slideshow also includes plenty of useful features for joining diagrams and images created in the program, as seen in question one of the red block assignment where we created a series of colored shapes using a slideshow. Below is an example of the slideshow language in use.
 
-[Source for Slideshow](https://www.asumu.xyz/blog/2018/03/31/making-the-most-of-lang-slideshow/)
+![](https://i.imgur.com/sopJDja.png)
 
 [Source for Slideshow](https://docs.racket-lang.org/slideshow/)
 
@@ -89,11 +128,22 @@ Slideshow specializes in creating slide presentations. Using a Racket to create 
 
 # _**Supported Paradigms**_
 
+## Functional 
+
+##
 # _**Under the Hood**_
 
 ## **#lang Line**
+The purpose of the Language Declaration serves is to indicate to Racket which reader the language should use to interpret the code. As such, the language must be the first line of code since everything afterward is passed through the reader that is chosen by the #lang line.
 
 ### [Source for #lang Under the Hood](https://beautifulracket.com/explainer/lang-line.html)
+
+## Memory Management
+
+
+## Programmable Programming Language
+
+
 
 # _**Additional Resources**_
 [Racket Tutorial](https://www.youtube.com/watch?v=n_7drg-R-YY)
