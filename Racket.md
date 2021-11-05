@@ -14,7 +14,6 @@ Out of the languages we've done in this course, Racket will be the most unique L
 
 [Image Source](https://levelup.gitconnected.com/an-introduction-to-sliding-window-algorithms-5533c4fe1cc7)
 
-
 ## **Basic Syntax**
 One of the first things someone learning Racket will take notice of is the use of brackets for code. In Racket, code is surrounded by brackets. You can call on variables, or numbers without the need for brackets but for function definition and function use, the code is surrounded by brackets. Either round brackets or square brackets can be used, with the convention of square brackets being used for conditional statements.
 
@@ -157,7 +156,8 @@ The purpose of the Language Declaration serves is to indicate to Racket which re
 
 ## Programmable Programming Language
 
-
+## My opinions
+I Personally found Racket to be a weird language. The syntax is awkward and quite ugly. However, I did appreciate how short the code was for each solution. Racket is able to maintain minimal code while providing a pretty complex solution which is great. Having used Matlab previously, I do not see any advantage to using Racket over it or other Functional alternatives, especially due to how little support Racket has within the greater programming community compared to the other more popular options. I do not see myself ever using Racket again, but learning it was an interesting look into Functional Languages.
 
 # _**Additional Resources**_
 [Racket Tutorial](https://www.youtube.com/watch?v=n_7drg-R-YY)
