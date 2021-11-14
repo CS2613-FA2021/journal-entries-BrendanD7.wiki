@@ -83,6 +83,16 @@ Recursion is very useful in Racket. Recursion is the act of calling on a functio
 
 [Source for Recursion](https://beautifulracket.com/explainer/recursion.html)
 
+## Pros and Cons of Racket Syntax
+
+|              Pros              |             Cons               |
+| -------------------------------| ------------------------------ |
+|          Short code            | Can be confusing to understand |
+| Expansive Mathematic Features  |         Lack of loops          |
+| Simple Syntax                  |   Code is not descriptive      |
+| Wide Variety of use cases      | Can be ugly to look at         |
+| Wide Variety of data types     |    Lack of variety in code reusability |
+
 # [Source for Racket Syntax Section](https://learnxinyminutes.com/docs/racket/)
  
 
@@ -137,9 +147,51 @@ Slideshow specializes in creating slide presentations. Using a Racket to create 
 
 [Source for Slideshow](https://docs.racket-lang.org/slideshow/)
 
+## Pros and Cons of Racket Data Structures and Libraries
+
+|              Pros              |             Cons               |
+| -------------------------------| ------------------------------ |
+| Wide Variety in data structures|  Many Data structures have bad performance |
+| DrRacket is helpful            |  Iterating through data structures not ideal for large collections|
+| Language Declaration is useful |  *******|
+| Expansive native support       |  *******|
+
 # _**Supported Paradigms**_
 
 ## Functional 
+Functional programming is the main paradigm of Racket. Similar to its parent languages Scheme and lisp, Racket was also developed as a functional language. Functional programming is a paradigm where programs consist of pure functions. Pure functions take in data, and process only that data to return a result. As such a pure function always returns the same result for a given input and cannot be affected by mutable states. A functional program follows a sequence of imperative statements that determine the path the program will follow. In Racket, you can define higher-order functions, which are functions that take in other functions as an argument. They are closely related to first-class functions as they both allow functions as arguments and results. Below is an example of a High-order function adapted from [Function Source](http://people.cs.uchicago.edu/~adamshaw/cmsc15100-2017/typed-racket-guide/part-09.html)
+
+```Racket
+(: add : Number -> Number -> Number)
+(define (add x)
+  (local
+    {(: add-x : Number -> Number)
+     (define (add-x y) (+ x y))}
+    add-x))
+```
+
+## Object-Oriented
+Object-Oriented programming is fully supported in Racket. Object-oriented programming is a paradigm where functions are defined as classes, which can contain several functions and variables. Classes in Racket can be overwritten and mutated. Classes also support inheritance where a class can be derived from a superclass. In Racket classes are defined using the class function, as well as the % symbol to indicate the class name. Below is an example of a class created in racket, adapted from [Class Source](https://docs.racket-lang.org/reference/createclass.html)
+
+```Racket
+(define point%
+  (class object%
+    (super-new)
+    (init-field [x 0] [y 0])
+     (define (get-x) x)
+    (define (do-get-y) y)
+    (public-final get-x [do-get-y get-y])))
+```
+[Source for Object-Oriented Programming](https://docs.racket-lang.org/reference/mzlib_class.html)
+
+## Imperative Programming
+
+## Pros and Cons of Programming Paradigms
+
+|              Pros                 |             Cons               |
+| --------------------------------- | ------------------------------ |
+| Functional Programming works great| Lack of variety in paradigms   |
+| Object-oriented inclusion is good | Non-Functional Programming is not ideal|
 
 
 # _**Under the Hood**_
@@ -151,8 +203,11 @@ The purpose of the Language Declaration serves is to indicate to Racket which re
 
 ### [Source for #lang Under the Hood](https://beautifulracket.com/explainer/lang-line.html)
 
-## Memory Management
+## Runtime
+Racket is a scripting language, as such, it is interpreted at runtime. The interpreter is determined by the lang line and from that declaration, the program is interpreted using that language. There are many benefits to interpreted languages, which include easy testing and debugging. Since the program runs so quickly after making a change, it is a lot easier to make changes to test fixes for the program. The main disadvantage of interpreted languages is that the runtime can be slower relative to compiled languages like C++ and Java.
 
+## Memory Management
+Racket allows for manual garbage collection, as well as automatic garbage collection. The garbage collector relies on pointers.
 
 ## Programmable Programming Language
 
