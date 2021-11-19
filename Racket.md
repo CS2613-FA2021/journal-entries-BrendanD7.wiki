@@ -184,15 +184,12 @@ Object-Oriented programming is fully supported in Racket. Object-oriented progra
 ```
 [Source for Object-Oriented Programming](https://docs.racket-lang.org/reference/mzlib_class.html)
 
-## Imperative Programming
-
 ## Pros and Cons of Programming Paradigms
 
 |              Pros                 |             Cons               |
 | --------------------------------- | ------------------------------ |
 | Functional Programming works great| Lack of variety in paradigms   |
 | Object-oriented inclusion is good | Non-Functional Programming is not ideal|
-
 
 # _**Under the Hood**_
 
@@ -207,9 +204,7 @@ The purpose of the Language Declaration serves is to indicate to Racket which re
 Racket is a scripting language, as such, it is interpreted at runtime. The interpreter is determined by the lang line and from that declaration, the program is interpreted using that language. There are many benefits to interpreted languages, which include easy testing and debugging. Since the program runs so quickly after making a change, it is a lot easier to make changes to test fixes for the program. The main disadvantage of interpreted languages is that the runtime can be slower relative to compiled languages like C++ and Java.
 
 ## Memory Management
-Racket allows for manual garbage collection, as well as automatic garbage collection. The garbage collector relies on pointers.
-
-## Programmable Programming Language
+Racket allows for manual garbage collection, as well as automatic garbage collection. The garbage collector relies on pointers. Racket has a malloc function that allows for memory allocations. Racket CGC (Conservative Garbage Collector) has a conservative garbage collector, while Racket 3m has a precise garbage collection. Racket CGC recognizes pointers at the beginning of allocated objects. 
 
 ## My opinions
 I Personally found Racket to be a weird language. The syntax is awkward and quite ugly. However, I did appreciate how short the code was for each solution. Racket is able to maintain minimal code while providing a pretty complex solution which is great. Having used Matlab previously, I do not see any advantage to using Racket over it or other Functional alternatives, especially due to how little support Racket has within the greater programming community compared to the other more popular options. I do not see myself ever using Racket again, but learning it was an interesting look into Functional Languages.
