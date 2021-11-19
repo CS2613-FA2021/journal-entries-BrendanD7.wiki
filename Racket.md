@@ -196,7 +196,7 @@ Object-Oriented programming is fully supported in Racket. Object-oriented progra
 ![](https://biomedicalodyssey.blogs.hopkinsmedicine.org/files/2020/02/programming-code-window-GettyImages-1124838925_640.jpg)
 
 ## **#lang Line**
-The purpose of the Language Declaration serves is to indicate to Racket which reader the language should use to interpret the code. As such, the language must be the first line of code since everything afterward is passed through the reader that is chosen by the #lang line.
+The purpose of the Language Declaration serves is to indicate to Racket which reader the language should use to interpret the code. As such, the language must be the first line of code since everything afterward is passed through the reader that is chosen by the #lang line. There are many examples in racket of languages that can be chosen in lang, such as slideshow, br, racket, and many more. Once the main language has been chosen, the racket runtime will know which language to interpret the program in.
 
 ### [Source for #lang Under the Hood](https://beautifulracket.com/explainer/lang-line.html)
 
@@ -208,6 +208,11 @@ Racket allows for manual garbage collection, as well as automatic garbage collec
 
 ## My opinions
 I Personally found Racket to be a weird language. The syntax is awkward and quite ugly. However, I did appreciate how short the code was for each solution. Racket is able to maintain minimal code while providing a pretty complex solution which is great. Having used Matlab previously, I do not see any advantage to using Racket over it or other Functional alternatives, especially due to how little support Racket has within the greater programming community compared to the other more popular options. I do not see myself ever using Racket again, but learning it was an interesting look into Functional Languages.
+
+
+![](https://racket-lang.org/img/racket-con-2018.png)
+
+[Image Source](https://racket-lang.org/)
 
 # _**Additional Resources**_
 [Racket Tutorial](https://www.youtube.com/watch?v=n_7drg-R-YY)
