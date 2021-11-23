@@ -12,6 +12,11 @@ Matlab is one of the languages I find has the easiest to understand syntax, bein
 ## Arithemtic
 Arithmetic in Matlab is quite expansive, and also simple. Below is a list of commonly used arithmetic and mathematical operators:
 
+| Symbol       | Purpose                                       |
+| :---         | :---                                          |
+| +            | :---                                          |
+| +            | :---                                          |
+| +            | :---                                          |
 
 ## Data Types
 Matlab has a good variety of data types for programmers to use, they have an especially extensive amount of arrays and similiar structures avaialable for use, many of these are data structures, but can be identified by their type within Matlab as well. Below is a list of commonly used Data Types:
