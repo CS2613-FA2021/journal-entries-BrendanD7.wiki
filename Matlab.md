@@ -1,3 +1,7 @@
+![](https://1000logos.net/wp-content/uploads/2021/04/MATLAB-logo-768x432.png)
+
+[Image Source](https://1000logos.net/matlab-logo/)
+
 ## Beginning Thoughts
 Matlab is actually a language I am quite familiar with, given that it was the first language I learned and the first I had a formal education for. I started my degree at UNB doing electrical engineering, before my transition to Software engineering this year, so I had actually completed CS1003 and as such have completed a Matlab focussed course. I found CS1003 to be very simple, possibly my easiest course last year, but it did spark my interest in programming that has led me into switching to software engineering. Matlab Syntax wise is quite a simple language, and I have retained most of my former knowledge of it. This will allow me to quite easily finish this block, but getting another chance to go back to Matlab after completing several programming courses since then will give me an interesting look into my first language.
 
@@ -5,6 +9,10 @@ Matlab is actually a language I am quite familiar with, given that it was the fi
 Matlab is a proprietary programming language developed by MathWorks. MathWorks is a company with a big background in mathematical programming software, being the developers of not only Matlab but also Simulink. Matlab has probably been the most prevalent programming language in engineering thus far, only slightly losing favor to languages like python in recent years. Matlab is a multi-paradigm language that allows for extensive mathematical programming, allowing for many forms of numeric computing and plotting. 
 
 # Syntax and Semantics
+
+![](https://www.freelancinggig.com/blog/wp-content/uploads/2019/01/Matlab-its-uses.jpg)
+
+[Image Source](https://www.freelancinggig.com/blog/2019/01/12/what-is-matlab-and-why-is-it-used/)
 
 ## Basic Syntax
 Matlab is one of the languages I find has the easiest to understand syntax, being very readable to an outsider as most commands have names very accurate to their function. The program structure is also quite simple, to understand how to write a complete Matlab program you do not need much knowledge. Matlab's extensive libraries allow for programmers to create a wide variety of programs in Matlab. 
