@@ -36,9 +36,47 @@ Matlab has a good variety of data types for programmers to use, they have an esp
 | Table        | Represent list of valies in tabular form      | Table with column name and data             |
 | Structs      | Represent Decimal Numbers                     | a: 1 b: {'A', 'B', 'C'}     |
 
+## Semi-Colons ;
+Semi-Colons serve a unique purpose in Matlab, one I have not seen in any other language I have worked with. They serve the purpose of suppressing the output of a specific line of code to the terminal. Since Matlab is a dynamic language, as well as being quite high-level, most commands are displayed in the terminal when executed. This can be stopped by adding a semi-colon to the end of a line to indicate that you do not wish for that line to be displayed in the terminal. This is useful when doing things such as defining variables, as you likely do not want to immediately display that variable. Adding a semi-colon after the function definition allows Matlab to create the variable without filling space in the output terminal.
+
+## Clearing Program State
+In CS1003, one of the first things we were taught was how to have a program start with a clear state each time you run it. This is performed by using the following commands:
+
+`clc;` Which Clears the Output terminal of any previous outputs
+
+`clear;` Which Wipes any previous data saved by the program such as variables and tables, to allow for the program to begin anew
+
+These commands are quite useful when it comes to testing as it allows for the programmer to have a clear terminal, and not run into issues where data does not clear when re-running the program with changes made to algorithms. Filling an old table with new data can cause issues, therefore running the clear command is quite important. 
+
 ## Defining Variables
+Matlab is a dynamic language, as such variables can be declared without having to declare their type in the initialization. For example, to create a string in Java, the following syntax is used: `String test = "Hello";` 
+
+But in Matlab, it can simply be done as `test = "Hello";`
+
+Matlab includes a typecast function that allows the programmer to modify the type of a variable if necessary. Its syntax is as follows:
+`Y = typecast(X,type)`
 
 ## Defining Functions
+Functions in Matlab function similarly to other languages, but with a few changes to their calls and their definition. The most important aspect of a function is that it must be defined at the bottom of a script, below any code that handles the program's state. When defining a function, a specific format must be followed. First, declare that you are defining a function with the "Function" keyword, then define the name of the variable that will be returned from the function. This is kind of similar to Java where you declare the type of the variable being returned, but here you are defining which variable will be returned by the function. Then after declaring the return variable, add an equals sign and the functions name, with any necessary parameters included as well. Then below the function, any code related to the function is contained between the function definition and the "end" keyword, which signifies the end of the function. Below is an example of a function definition in Matlab:
+
+```Matlab
+function result = factorial(input)
+    result = prod(1:input);
+end
+```
+
+## Plotting
+Matlab includes many useful functions that allow for plotting data in a variety of ways. In my experience, I have especially taken advantage of the scatter plot function. Plot functions allow you to plot data in a variety of forms onto a graph, with another variety of commands that allow you to modify the plot, such as changing point colors, adding trend-lines, adding equations and labels to the graph, and even adding titles to the graph if necessary. Several sets of data can also be added to the same graph, this is done by using the "hold on" command to let Matlab know that you wish to combine the data into one graph. Some commonly used plots include Plot, Histogram, scatter, bar pie, and many more. Below is an example of creating a scatter plot, with colored data points, and a modified title:
+
+```Matlab
+figure(1)
+scatter(cities1.Var2(:, 1), cities1.Var3(:, 1), 25, 'filled', 'black');
+hold on
+scatter(locations1.Var1(:, 1), locations1.Var2(:, 1), 25, 'filled', 'red');
+```
+
+### Output Figure
+![](https://i.imgur.com/9XMEQkM.png)
 
 
 # Data Structures and Libraries
