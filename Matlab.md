@@ -3,10 +3,10 @@
 [Image Source](https://1000logos.net/matlab-logo/)
 
 ## Beginning Thoughts
-Matlab is actually a language I am quite familiar with, given that it was the first language I learned and the first I had a formal education for. I started my degree at UNB doing electrical engineering, before my transition to Software engineering this year, so I had actually completed CS1003 and as such have completed a Matlab focussed course. I found CS1003 to be very simple, possibly my easiest course last year, but it did spark my interest in programming that has led me into switching to software engineering. Matlab Syntax wise is quite a simple language, and I have retained most of my former knowledge of it. This will allow me to quite easily finish this block, but getting another chance to go back to Matlab after completing several programming courses since then will give me an interesting look into my first language.
+Matlab is actually a language I am quite familiar with, given that it was the first language I learned and the first I had a formal education for. I started my degree at UNB doing electrical engineering, before my transition to Software engineering this year, so I had actually completed CS1003 and as such have completed a Matlab-focused course. I found CS1003 to be very simple, possibly my easiest course last year, but it did spark my interest in programming that has led me into switching to software engineering. Matlab Syntax wise is quite a simple language, and I have retained most of my former knowledge of it. This will allow me to quite easily finish this block, but getting another chance to go back to Matlab after completing several programming courses since then will give me an interesting look into my first language.
 
 ## Matlab Introduction
-Matlab is a proprietary programming language developed by MathWorks. MathWorks is a company with a big background in mathematical programming software, being the developers of not only Matlab but also Simulink. Matlab has probably been the most prevalent programming language in engineering thus far, only slightly losing favor to languages like python in recent years. Matlab is a multi-paradigm language that allows for extensive mathematical programming, allowing for many forms of numeric computing and plotting. 
+Matlab is a proprietary programming language developed by MathWorks. MathWorks is a company with a big background in mathematical programming software, being the developers of not only Matlab but also Simulink. Matlab has probably been the most prevalent programming language in engineering thus far, only slightly losing favor to languages like Python in recent years. Matlab is a multi-paradigm language that allows for extensive mathematical programming, allowing for many forms of numeric computing and plotting. 
 
 # Syntax and Semantics
 
@@ -15,7 +15,16 @@ Matlab is a proprietary programming language developed by MathWorks. MathWorks i
 [Image Source](https://www.freelancinggig.com/blog/2019/01/12/what-is-matlab-and-why-is-it-used/)
 
 ## Basic Syntax
-Matlab is one of the languages I find has the easiest to understand syntax, being very readable to an outsider as most commands have names very accurate to their function. The program structure is also quite simple, to understand how to write a complete Matlab program you do not need much knowledge. Matlab's extensive libraries allow for programmers to create a wide variety of programs in Matlab. 
+Matlab is one of the languages I find has the easiest to understand syntax, being very readable to an outsider as most commands have names very accurate to their function. The program structure is also quite simple, to understand how to write a complete Matlab program you do not need much knowledge. Matlab's extensive libraries allow for programmers to create a wide variety of programs in Matlab. Some examples of commonly used simple functions are listed below, alongside their functionalities:
+
+| Command            | Function                                         |
+| :---:              | :---:                                            |
+| disp               | Display the parameters to the terminal           |
+| fprintf            | Display a formatted message to the terminal      |
+| rand(n)            | Generate an n by n matrix of random values       |
+| zeroz(n,m)         | Generate an n by m matrix with empty values      |
+| rand(n)            | Generate an n by n matrix of random values       |
+
 
 ## Arithmetic
 Arithmetic in Matlab is quite expansive, and also simple. Below is a list of commonly used arithmetic and mathematical operators:
@@ -56,6 +65,11 @@ In CS1003, one of the first things we were taught was how to have a program star
 
 These commands are quite useful when it comes to testing as it allows for the programmer to have a clear terminal, and not run into issues where data does not clear when re-running the program with changes made to algorithms. Filling an old table with new data can cause issues, therefore running the clear command is quite important. 
 
+## Conditional Statements and Loops
+Conditional statements are simple in Matlab and very similar to other languages. The main difference from other languages is the use of the "end" keyword to signify the end of a conditional, rather than a form of indentation of curly braces, end is also used to indicate the end of a loop. In Matlab, if statements are similar to most languages, is based on fulfilling a condition to execute specific code, the syntax for else-if in Matlab is elseif.
+
+Loops also work similarly to other languages with one main difference, the way the loop increments is shown in a quite shorthanded version of code. Compared to the infamous "for(int i=0; i<array.length; i++)" loop from Java, Matlab takes a much simpler form of the same concept. In Matlab for loops are executed with the following syntax to loop through an element: `for index = values`
+
 ## Defining Variables
 Matlab is a dynamic language, as such variables can be declared without having to declare their type in the initialization. For example, to create a string in Java, the following syntax is used: `String test = "Hello";` 
 
@@ -88,6 +102,9 @@ scatter(locations1.Var1(:, 1), locations1.Var2(:, 1), 25, 'filled', 'red');
 
 
 # Data Structures and Libraries
+![](https://www.mathworks.com/help/matlab/matlab_prog/fundamental_classes.png)
+
+[Image Source](https://www.mathworks.com/help/matlab/matlab_prog/fundamental-matlab-classes.html)
 
 ## Importance of Matrices/Arrays in Matlab
 Matlab is actually short to Matrix Laboratory, I find this exemplifies just how important Matrices and arrays are in Matlab. Matlab is a language designed to operate primarily on matrices, and as a fun fact, every single data type in Matlab is a multi-dimensional array, even Strings, and numbers. Matlab includes extensive functionality for working with a wide variety of matrices, of any dimension, as such it is one of the best languages for operating on large data sets, as that is the point of the language in the first place!
@@ -134,8 +151,26 @@ cellArray = {1, [1 2 3 4 5], "Hello"}
 ### cellArray Display
 ![](https://i.imgur.com/ETGUGgR.png)
 
+## Addons 
+Matlab includes native support for downloading and implementing user-defined functions and features known as add-ons. Addons can take many forms, such as changing the display theme of Matlab or adding extra toolboxes and simulations to comply with a specific design, such as support for specific FPGA implementations. This is a very helpful tool for those that use Matlab for a variety of purposes, as it allows for programmers to take advantage of extra functionality that is not natively supported without any extra effort being spared. I found myself downloading a few early on to improve the visual design and functionality of Matlab, such as using Matlab schemer to change my theme to a darker theme.
+
 # Supported Paradigms
-Text here
+![](https://www.tutorialandexample.com/wp-content/uploads/2021/06/MATLAB-Features-2.png)
+
+## Basic Overview
+Matlab is a multi-paradigm language, it does not really follow any paradigm by default, rather it is a combination of many different paradigms. Many different paradigms can be used effectively in Matlab, making it a great option for a high-level language.
+
+[Image Source](https://www.tutorialandexample.com/matlab-features/)
+
+## Functional
+Functional Programming is often used in Matlab due to its extensive background in Mathematics and science. A functional program consists of functions.
+
+## Imperative
+
+## Procedural
+
+## Object-Oriented
+
+## Array Programming
 
 # Under the Hood
-Text here
