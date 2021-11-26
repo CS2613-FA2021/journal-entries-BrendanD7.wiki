@@ -106,6 +106,9 @@ disp(array)
 ## Tables
 
 ## Structs
+Structs are a data structure that allows for related data to be grouped by data containers called "fields". Each field can contain any type of data. Fields are accessed using "dot notation" where the syntax is as follows: `x = struct.fieldName`
+
+To create a struct, the field names of the struct must be indicated, data must also be added to the fields separately, you can not add data to field 1 and field 2 at the exact same time, or on the same line. 
 
 ## Cell Arrays
 
