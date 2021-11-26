@@ -88,7 +88,26 @@ scatter(locations1.Var1(:, 1), locations1.Var2(:, 1), 25, 'filled', 'red');
 
 
 # Data Structures and Libraries
-Text here
+
+## Importance of Matrices/Arrays in Matlab
+Matlab is actually short to Matrix Laboratory, I find this exemplifies just how important Matrices and arrays are in Matlab. Matlab is a language designed to operate primarily on matrices, and as a fun fact, every single data type in Matlab is a multi-dimensional array, even Strings, and numbers. Matlab includes extensive functionality for working with a wide variety of matrices, of any dimension, as such it is one of the best languages for operating on large data sets, as that is the point of the language in the first place!
+
+## Arrays
+Arrays come in many types in Matlab, here I will cover a description of a basic array. Arrays are defined as a set of data, held in rows and columns. To indicate the end of a row, a semi-colon is added in the array to indicate the beginning of a new row. Arrays can be modified, iterated, and viewed in a variety of ways. An especially useful feature is the inclusion of matrix operations, such as matrix multiplication and transposing.
+Arrays are useful to represent vectors, and simple matrices for use within a program. Below is an example of the creation of a 3x3 Array or numbers.
+
+```Matlab
+array = [1 2 3; 4 5 6; 7 8 9];
+disp(array)
+```
+
+### Output of Array Display
+![](https://i.imgur.com/dWBT793.png)
+## Tables
+
+## Structs
+
+## Cell Arrays
 
 # Supported Paradigms
 Text here
