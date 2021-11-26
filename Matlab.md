@@ -103,14 +103,36 @@ disp(array)
 
 ### Output of Array Display
 ![](https://i.imgur.com/dWBT793.png)
+
 ## Tables
+Tables are a tabular form of data that allows for storage of column-oriented data, in the form of a table similar to a spreadsheet. It is commonly used when reading data from an excel sheet, or a csv file. Tables consist of rows and columns. There are no restrictions on data types in rows, but each row must be of the same length. There are many pre-included functions that allow for converting sets of data into table format, such as array2table, cell2table, struct2table and more. There are also a number of functions to operate on the table, such as sorting data and joining tables. Below is an example of reading a table from excel and displaying the elements of the table:
+
+```Matlab
+cities1 = readtable('Cities1.csv');
+```
+
+### Table Output
+![](https://i.imgur.com/ZGmxXRQ.png)
 
 ## Structs
 Structs are a data structure that allows for related data to be grouped by data containers called "fields". Each field can contain any type of data. Fields are accessed using "dot notation" where the syntax is as follows: `x = struct.fieldName`
 
-To create a struct, the field names of the struct must be indicated, data must also be added to the fields separately, you can not add data to field 1 and field 2 at the exact same time, or on the same line. 
+To create a struct, the field names of the struct must be indicated, data must also be added to the fields separately, you can not add data to field 1 and field 2 at the exact same time, or on the same line. Structs are useful when a set of data shares common relations that can be attributed to fields in a struct, such as in question 1 where we had locations with an x position, y position, and a closest city field.
+Below is an example of a struct created, with fields for an x position, y position and a name.
+
+```Matlab
+example = struct('x',{},'y',{}, 'name',{});
+```
 
 ## Cell Arrays
+Cell arrays are special type of array that stores data into cells, each cell can contain a variety of data. Cell arrays are indexed using curly brace notation "cellArray{1}" to return the elements of cell 1 of the array. Cell arrays are useful for nontabluar data that will be accessed through an index. Below is an example of the creation of a cell array:
+
+```Matlab
+cellArray = {1, [1 2 3 4 5], "Hello"}
+```
+
+### cellArray Display
+![](https://i.imgur.com/ETGUGgR.png)
 
 # Supported Paradigms
 Text here
