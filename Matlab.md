@@ -5,6 +5,8 @@
 ## Beginning Thoughts
 Matlab is actually a language I am quite familiar with, given that it was the first language I learned and the first I had a formal education for. I started my degree at UNB doing electrical engineering, before my transition to Software engineering this year, so I had actually completed CS1003 and as such have completed a Matlab-focused course. I found CS1003 to be very simple, possibly my easiest course last year, but it did spark my interest in programming that has led me into switching to software engineering. Matlab Syntax wise is quite a simple language, and I have retained most of my former knowledge of it. This will allow me to quite easily finish this block, but getting another chance to go back to Matlab after completing several programming courses since then will give me an interesting look into my first language.
 
+![](https://www.shad.ca/wp-content/uploads/2019/06/campuslogo-unb@2x.jpg)
+
 ## Matlab Introduction
 Matlab is a proprietary programming language developed by MathWorks. MathWorks is a company with a big background in mathematical programming software, being the developers of not only Matlab but also Simulink. Matlab has probably been the most prevalent programming language in engineering thus far, only slightly losing favor to languages like Python in recent years. Matlab is a multi-paradigm language that allows for extensive mathematical programming, allowing for many forms of numeric computing and plotting. 
 
@@ -58,7 +60,9 @@ Matlab has a good variety of data types for programmers to use, they have an esp
 [Source for Data Types](https://www.mathworks.com/help/matlab/data-types.html)
 
 ## Semi-Colons ;
-Semi-Colons serve a unique purpose in Matlab, one I have not seen in any other language I have worked with. They serve the purpose of suppressing the output of a specific line of code to the terminal. Since Matlab is a dynamic language, as well as being quite high-level, most commands are displayed in the terminal when executed. This can be stopped by adding a semi-colon to the end of a line to indicate that you do not wish for that line to be displayed in the terminal. This is useful when doing things such as defining variables, as you likely do not want to immediately display that variable. Adding a semi-colon after the function definition allows Matlab to create the variable without filling space in the output terminal.
+Semi-Colons serve a unique purpose in Matlab, one I have not seen in any other language I have worked with. They serve the purpose of suppressing the output of a specific line of code to the terminal. Since Matlab is a dynamic language, as well as being quite high-level, most commands are displayed in the terminal when executed. This can be stopped by adding a semi-colon to the end of a line to indicate that you do not wish for that line to be displayed in the terminal. This is useful when doing things such as defining variables, as you likely do not want to immediately display that variable. Adding a semi-colon after the function definition allows Matlab to create the variable without filling space in the output terminal. Below is an example of running a command with, and without a semicolon.
+
+![](https://i.imgur.com/tjqsom8.png)
 
 ## Clearing Program State
 In CS1003, one of the first things we were taught was how to have a program start with a clean state each time you run it. This is performed by using the following commands:
@@ -73,6 +77,8 @@ These commands are quite useful when it comes to testing as it allows for the pr
 Conditional statements are simple in Matlab and very similar to other languages. The main difference from other languages is the use of the "end" keyword to signify the end of a conditional, rather than a form of indentation of curly braces, end is also used to indicate the end of a loop. In Matlab, if statements are similar to most languages, is based on fulfilling a condition to execute specific code, the syntax for else-if in Matlab is elseif.
 
 Loops also work similarly to other languages with one main difference, the way the loop increments is shown in a quite shorthanded version of code. Compared to the infamous "for(int i=0; i<array.length; i++)" loop from Java, Matlab takes a much simpler form of the same concept. In Matlab for loops are executed with the following syntax to loop through an element: `for index = values`
+
+[Conditional Statements and Loops Source](https://www.mathworks.com/help/matlab/matlab_prog/conditional-statements.html)
 
 ## Defining Variables
 Matlab is a dynamic language, as such variables can be declared without having to declare their type in the initialization. For example, to create a string in Java, the following syntax is used: `String test = "Hello";` 
@@ -168,7 +174,9 @@ cellArray = {1, [1 2 3 4 5], "Hello"}
 ![](https://i.imgur.com/ETGUGgR.png)
 
 ## Addons 
-Matlab includes native support for downloading and implementing user-defined functions and features known as add-ons. Addons can take many forms, such as changing the display theme of Matlab or adding extra toolboxes and simulations to comply with a specific design, such as support for specific FPGA implementations. This is a very helpful tool for those that use Matlab for a variety of purposes, as it allows for programmers to take advantage of extra functionality that is not natively supported without any extra effort being spared. I found myself downloading a few early on to improve the visual design and functionality of Matlab, such as using Matlab schemer to change my theme to a darker theme.
+Matlab includes native support for downloading and implementing user-defined functions and features known as add-ons. Addons can take many forms, such as changing the display theme of Matlab or adding extra toolboxes and simulations to comply with a specific design, such as support for specific FPGA implementations. This is a very helpful tool for those that use Matlab for a variety of purposes, as it allows for programmers to take advantage of extra functionality that is not natively supported without any extra effort being spared. I found myself downloading a few early on to improve the visual design and functionality of Matlab, such as using Matlab schemer to change my theme to a darker theme. Below is a visual of the front page of the addon explorer.
+
+![](https://i.imgur.com/8T01uNZ.png)
 
 [Source for addons](https://www.mathworks.com/help/matlab/add-ons.html)
 
@@ -257,5 +265,7 @@ Matlab is an interpreted language, as such, there is no need to compile manually
 ## Final Thoughts
 Matlab is a language that I like decently well. Using Matlab again after learning so many other languages has made me see the benefits of Matlab, though I did not maintain as much knowledge from CS1003 as I expected. Though most of my knowledge on plotting remained, I had to spend a decent amount of time searching for function names online, and their purposes. In the end, I enjoyed being able to work with Matlab again, and can definitely see its uses in engineering, but can also see why it is losing favour to python now.
 
-
-
+# Additional Resources
+## [kNN Tutorial](https://www.youtube.com/watch?v=9m8hy5-HauY)
+## [Basic Syntax](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
+## [Matlab Documentation](https://www.mathworks.com/help/matlab/)
