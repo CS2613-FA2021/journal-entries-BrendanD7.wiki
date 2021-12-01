@@ -247,6 +247,10 @@ point1.distanceFunc(2,3);
 
 # Under the Hood
 
+![](https://freecoursesite.uk/wp-content/uploads/2020/11/Intro-to-MATLAB-under-3-hours-Course.jpg)
+
+[Image Source](https://freecoursesite.uk/matlab-programming-in-under-3-hours/)
+
 ## Memory Management
 Matlab has automatic memory management that is usually efficient enough to not cause problems. When a variable is assigned in Matlab, a contiguous block of memory is allocated to store the data. Matlab also stores other elements such as array data and dimensions in another block of memory called the "header". Adding new elements to an array expands the array in memory to allow storage to remain contiguous. Matlab does this by searching for a new block of memory large enough to hold the expanded memory and copy it over. The opposite takes place when data is removed from an array.
 
@@ -261,6 +265,11 @@ A unique feature in Matlab that I find very useful is the workspace. The workspa
 Matlab is an interpreted language, as such, there is no need to compile manually as the program is compiled at runtime. This is done by the Matlab compiler, which interprets the code at runtime to display results. Matlab's compiler commonly sees changes so finding a proper description of the workflow is quite difficult to find. A common issue with Matlab is its speed and efficiency. One of the main drawbacks to Matlab is its incredibly slow runtime. When experimenting with large data sets, or creating many complex plots, it can take multiple seconds for the program to compile and run, which in relation to languages like C++ is not good. It was something I have always been annoyed by while using Matlab, especially due to its incredibly large memory usage compared to other languages, which causes it to run very slowly on my weaker school laptop.
 
 [Source for Runtime](https://www.mathworks.com/products/compiler/matlab-runtime.html#:~:text=The%20MATLAB%20Runtime%20is%20a,software%20components%20quickly%20and%20securely.)
+
+## Matlab IDE
+Matlab is a language that is strictly used within its own development tool. You can write code outside of Matlab, but due to the sheer amount of features included in the Matlab runtime environment, it would be a bad idea to do so. It is a very useful tool for developing programs in Matlab due to features such as the workspace, the output terminal, addons, text highlighting, and syntax checking. It is also a very customizable environment, it can be customized to the liking of any user if needed. Below is a visual of the Matlab environment.
+
+![](https://i.imgur.com/0TJeNTr.png)
 
 ## Final Thoughts
 Matlab is a language that I like decently well. Using Matlab again after learning so many other languages has made me see the benefits of Matlab, though I did not maintain as much knowledge from CS1003 as I expected. Though most of my knowledge on plotting remained, I had to spend a decent amount of time searching for function names online, and their purposes. In the end, I enjoyed being able to work with Matlab again, and can definitely see its uses in engineering, but can also see why it is losing favour to python now.
