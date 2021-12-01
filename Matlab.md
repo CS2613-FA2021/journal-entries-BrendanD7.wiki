@@ -61,7 +61,7 @@ Matlab has a good variety of data types for programmers to use, they have an esp
 Semi-Colons serve a unique purpose in Matlab, one I have not seen in any other language I have worked with. They serve the purpose of suppressing the output of a specific line of code to the terminal. Since Matlab is a dynamic language, as well as being quite high-level, most commands are displayed in the terminal when executed. This can be stopped by adding a semi-colon to the end of a line to indicate that you do not wish for that line to be displayed in the terminal. This is useful when doing things such as defining variables, as you likely do not want to immediately display that variable. Adding a semi-colon after the function definition allows Matlab to create the variable without filling space in the output terminal.
 
 ## Clearing Program State
-In CS1003, one of the first things we were taught was how to have a program start with a clear state each time you run it. This is performed by using the following commands:
+In CS1003, one of the first things we were taught was how to have a program start with a clean state each time you run it. This is performed by using the following commands:
 
 `clc;` Which Clears the Output terminal of any previous outputs
 
@@ -132,7 +132,7 @@ disp(array)
 ![](https://i.imgur.com/dWBT793.png)
 
 ## Tables
-Tables are a tabular form of data that allows for storage of column-oriented data, in the form of a table similar to a spreadsheet. It is commonly used when reading data from an excel sheet, or a csv file. Tables consist of rows and columns. There are no restrictions on data types in rows, but each row must be of the same length. There are many pre-included functions that allow for converting sets of data into table format, such as array2table, cell2table, struct2table and more. There are also a number of functions to operate on the table, such as sorting data and joining tables. Below is an example of reading a table from excel and displaying the elements of the table:
+Tables are a tabular form of data that allows for the storage of column-oriented data, in the form of a table similar to a spreadsheet. It is commonly used when reading data from an excel sheet, or a CSV file. Tables consist of rows and columns. There are no restrictions on data types in rows, but each row must be of the same length. There are many pre-included functions that allow for converting sets of data into a table format, such as array2table, cell2table, struct2table, and more. There are also a number of functions to operate on the table, such as sorting data and joining tables. Below is an example of reading a table from excel and displaying the elements of the table:
 
 ```Matlab
 cities1 = readtable('Cities1.csv');
@@ -146,8 +146,8 @@ cities1 = readtable('Cities1.csv');
 ## Structs
 Structs are a data structure that allows for related data to be grouped by data containers called "fields". Each field can contain any type of data. Fields are accessed using "dot notation" where the syntax is as follows: `x = struct.fieldName`
 
-To create a struct, the field names of the struct must be indicated, data must also be added to the fields separately, you can not add data to field 1 and field 2 at the exact same time, or on the same line. Structs are useful when a set of data shares common relations that can be attributed to fields in a struct, such as in question 1 where we had locations with an x position, y position, and a closest city field.
-Below is an example of a struct created, with fields for an x position, y position and a name.
+To create a struct, the field names of the struct must be indicated, data must also be added to the fields separately, you can not add data to field 1 and field 2 at the exact same time, or on the same line. Structs are useful when a set of data shares common relations that can be attributed to fields in a struct, such as in question 1 where we had locations with an x position, y position, and the closest city field.
+Below is an example of a struct created, with fields for an x position, y position, and a name.
 
 ```Matlab
 example = struct('x',{},'y',{}, 'name',{});
@@ -156,7 +156,7 @@ example = struct('x',{},'y',{}, 'name',{});
 [Source for Structs](https://www.mathworks.com/help/matlab/ref/struct.html)
 
 ## Cell Arrays
-Cell arrays are special type of array that stores data into cells, each cell can contain a variety of data. Cell arrays are indexed using curly brace notation "cellArray{1}" to return the elements of cell 1 of the array. Cell arrays are useful for nontabluar data that will be accessed through an index. Below is an example of the creation of a cell array:
+Cell arrays are a special type of array that stores data into cells, each cell can contain a variety of data. Cell arrays are indexed using curly brace notation "cellArray{1}" to return the elements of cell 1 of the array. Cell arrays are useful for non-tabular data that will be accessed through an index. Below is an example of the creation of a cell array:
 
 ```Matlab
 cellArray = {1, [1 2 3 4 5], "Hello"}
@@ -175,39 +175,87 @@ Matlab includes native support for downloading and implementing user-defined fun
 # Supported Paradigms
 ![](https://www.tutorialandexample.com/wp-content/uploads/2021/06/MATLAB-Features-2.png)
 
+[Image Source](https://www.tutorialandexample.com/matlab-features/)
+
 ## Basic Overview
 Matlab is a multi-paradigm language, it does not really follow any paradigm by default, rather it is a combination of many different paradigms. Many different paradigms can be used effectively in Matlab, making it a great option for a high-level language.
 
-[Image Source](https://www.tutorialandexample.com/matlab-features/)
-
 ## Functional
-Functional Programming is often used in Matlab due to its extensive background in Mathematics and science. A functional program consists of functions. Each function 
+Functional Programming is often used in Matlab due to its extensive background in Mathematics and science. A functional program consists of functions. Programs will consist of pure functions. A pure function will return the same output for a given input, no matter how many times it's run. As such, it is commonly used in mathematical cases due to its consistent results. Since Matlab is a very scientific language, there are actually quite a lot of uses for functional programming, and it's very common to see used in engineering because of this. Below is an example of a simple functional method adapted from [Source for Functional Method](https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/submissions/39735/versions/4/previews/html/functional_programming_examples.html)
 
-## Imperative
 
+```Matlab
+% First, calculate a state transition matrix that represents a harmonic
+% oscillator with damping.
+Phi = expm(0.5*[0 1; -1 -0.2]);
+
+% Now create the loop.
+x   = loop({[1; 0], 1}, ...                  % Initial state
+           @(x,k) k <= 100, ...              % While k <= 100
+           @(x,k) {[x, Phi * x(:, end)], ... %   Update x
+                   k + 1}, ...               %   Update k
+           @(x,k) x);                        % End, return x
+
+% Create a plot function.
+plot_it = @(n, x, y, t) {subplot(2, 1, n), ...            % Select subplot.
+                         plot(x), ...                     % Plot the data.
+                         iif(nargin==4, @() title(t), ... % If there's a
+                             true,        []), ...        % title, add it.
+                         ylabel(y), ...                   % Label y
+                         xlabel('Time (s)')};             % and x axes.
+
+% Plot the result.
+plot_it(1, x(1, :), 'Position (m)', 'Harmonic Oscillator');
+plot_it(2, x(2, :), 'Velocity (m/s)');
+```
 
 ## Procedural
+Procedural programming is a paradigm built around a program having sequences of instructions to be executed. Programs are divided into sets of instructions called procedures, which are meant to be executed in a specific order. It is a step-wise procedure that will commonly see use in programs that follow a linear pattern, such as a bank deposit application. Due to it following a linear pattern, code is not reusable and is prone to errors, as such it is not common to use strictly procedural programming for anything more than simple applications.
+
+![](http://www.c-jump.com/CIT73/Week01/images/using_global_data.jpg)
+
+[Image Source](http://www.c-jump.com/CIT73/Week01/W01_0070_difference.htm)
 
 ## Object-Oriented
+Object-oriented programming in Matlab is an approach where a program is defined as a class, containing properties and methods. Properties are like variables, representing specific data. Methods allow for the program to operate with given functions, that are specific to that class. Object-oriented programming is not as inherently useful in Matlab as it is in other languages, but there may be opportunities that object-oriented programming may be useful. Objects in Matlab actually operate quite similarly to structs and can be used in scripts other than the one they are written in. Below is an example of creating a class in Matlab, as well as creating an object out of it.
 
-## Array Programming
+```Matlab
+classdef point
+   properties
+       x;
+       y;
+   end 
+methods
+  function distance = distanceFunc(x,y)
+       distance = sqrt(x^2 + y^2);
+  end
+end
 
+point1 = point(2,3);
+point1.distanceFunc(2,3);
+```
 
 ### [Source for Paradigms](https://www.geeksforgeeks.org/introduction-of-programming-paradigms/)
 
 # Under the Hood
 
 ## Memory Management
+Matlab has automatic memory management that is usually efficient enough to not cause problems. When a variable is assigned in Matlab, a contiguous block of memory is allocated to store the data. Matlab also stores other elements such as array data and dimensions in another block of memory called the "header". Adding new elements to an array expands the array in memory to allow storage to remain contiguous. Matlab does this by searching for a new block of memory large enough to hold the expanded memory and copy it over. The opposite takes place when data is removed from an array.
+
+### The workspace
+A unique feature in Matlab that I find very useful is the workspace. The workspace contains variables that are saved in the program's memory. It is very useful to view what data is stored, and how it was stored, without having to print out the data again to view it. Workspace variables do not persist when Matlab is closed, but you can save data into compressed files to be re-used. Below is a visual display of the Matlab workspace browser with a set of variables included inside.
+
+![](https://i.imgur.com/8Q0uDWo.png)
 
 [Source for Memory Management](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html)
 
-
 ## Matlab Runtime
+Matlab is an interpreted language, as such, there is no need to compile manually as the program is compiled at runtime. This is done by the Matlab compiler, which interprets the code at runtime to display results. Matlab's compiler commonly sees changes so finding a proper description of the workflow is quite difficult to find. A common issue with Matlab is its speed and efficiency. One of the main drawbacks to Matlab is its incredibly slow runtime. When experimenting with large data sets, or creating many complex plots, it can take multiple seconds for the program to compile and run, which in relation to languages like C++ is not good. It was something I have always been annoyed by while using Matlab, especially due to its incredibly large memory usage compared to other languages, which causes it to run very slowly on my weaker school laptop.
 
 [Source for Runtime](https://www.mathworks.com/products/compiler/matlab-runtime.html#:~:text=The%20MATLAB%20Runtime%20is%20a,software%20components%20quickly%20and%20securely.)
 
 ## Final Thoughts
-
+Matlab is a language that I like decently well. Using Matlab again after learning so many other languages has made me see the benefits of Matlab, though I did not maintain as much knowledge from CS1003 as I expected. Though most of my knowledge on plotting remained, I had to spend a decent amount of time searching for function names online, and their purposes. In the end, I enjoyed being able to work with Matlab again, and can definitely see its uses in engineering, but can also see why it is losing favour to python now.
 
 
 
