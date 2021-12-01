@@ -41,6 +41,8 @@ Arithmetic in Matlab is quite expansive, and also simple. Below is a list of com
 | '            | Matrix Transpose                              |
 | mod          | Calculate Remainder of Divison                |
 
+[Source for Arithmetic](https://www.mathworks.com/help/matlab/arithmetic.html)
+
 ## Data Types
 Matlab has a good variety of data types for programmers to use, they have an especially extensive amount of arrays and similar structures available for use, many of these are data structures, but can be identified by their type within Matlab as well. Below is a list of commonly used Data Types:
 
@@ -52,6 +54,8 @@ Matlab has a good variety of data types for programmers to use, they have an esp
 | Array        | Represent lists of data                       | [1 2 3 4]     |
 | Table        | Represent list of valies in tabular form      | Table with column name and data             |
 | Structs      | Represent Decimal Numbers                     | a: 1 b: {'A', 'B', 'C'}     |
+
+[Source for Data Types](https://www.mathworks.com/help/matlab/data-types.html)
 
 ## Semi-Colons ;
 Semi-Colons serve a unique purpose in Matlab, one I have not seen in any other language I have worked with. They serve the purpose of suppressing the output of a specific line of code to the terminal. Since Matlab is a dynamic language, as well as being quite high-level, most commands are displayed in the terminal when executed. This can be stopped by adding a semi-colon to the end of a line to indicate that you do not wish for that line to be displayed in the terminal. This is useful when doing things such as defining variables, as you likely do not want to immediately display that variable. Adding a semi-colon after the function definition allows Matlab to create the variable without filling space in the output terminal.
@@ -87,6 +91,8 @@ function result = factorial(input)
 end
 ```
 
+[Source for Functions](https://www.mathworks.com/help/matlab/matlab_prog/create-functions-in-files.html)
+
 ## Plotting
 Matlab includes many useful functions that allow for plotting data in a variety of ways. In my experience, I have especially taken advantage of the scatter plot function. Plot functions allow you to plot data in a variety of forms onto a graph, with another variety of commands that allow you to modify the plot, such as changing point colors, adding trend-lines, adding equations and labels to the graph, and even adding titles to the graph if necessary. Several sets of data can also be added to the same graph, this is done by using the "hold on" command to let Matlab know that you wish to combine the data into one graph. Some commonly used plots include Plot, Histogram, scatter, bar pie, and many more. Below is an example of creating a scatter plot, with colored data points, and a modified title:
 
@@ -96,6 +102,8 @@ scatter(cities1.Var2(:, 1), cities1.Var3(:, 1), 25, 'filled', 'black');
 hold on
 scatter(locations1.Var1(:, 1), locations1.Var2(:, 1), 25, 'filled', 'red');
 ```
+
+[Source for Plotting](https://www.mathworks.com/help/matlab/ref/plot.html)
 
 ### Output Figure
 ![](https://i.imgur.com/9XMEQkM.png)
@@ -109,14 +117,16 @@ scatter(locations1.Var1(:, 1), locations1.Var2(:, 1), 25, 'filled', 'red');
 ## Importance of Matrices/Arrays in Matlab
 Matlab is actually short to Matrix Laboratory, I find this exemplifies just how important Matrices and arrays are in Matlab. Matlab is a language designed to operate primarily on matrices, and as a fun fact, every single data type in Matlab is a multi-dimensional array, even Strings, and numbers. Matlab includes extensive functionality for working with a wide variety of matrices, of any dimension, as such it is one of the best languages for operating on large data sets, as that is the point of the language in the first place!
 
-## Arrays
-Arrays come in many types in Matlab, here I will cover a description of a basic array. Arrays are defined as a set of data, held in rows and columns. To indicate the end of a row, a semi-colon is added in the array to indicate the beginning of a new row. Arrays can be modified, iterated, and viewed in a variety of ways. An especially useful feature is the inclusion of matrix operations, such as matrix multiplication and transposing.
-Arrays are useful to represent vectors, and simple matrices for use within a program. Below is an example of the creation of a 3x3 Array or numbers.
+## Matrices
+Matrices come in many types in Matlab, here I will cover a description of a basic matrix. Matrices are defined as a set of data, held in rows and columns. To indicate the end of a row, a semi-colon is added in the matrix to indicate the beginning of a new row. Matrices can be modified, iterated, and viewed in a variety of ways. An especially useful feature is the inclusion of matrix operations, such as matrix multiplication and transposing.
+Matrices are useful to represent vectors and simple matrices for use within a program. Below is an example of the creation of a 3x3 matrix or numbers.
 
 ```Matlab
 array = [1 2 3; 4 5 6; 7 8 9];
 disp(array)
 ```
+
+[Source For Matrices](https://www.mathworks.com/help/matlabmobile/ug/creating-matrices-and-arrays.html#:~:text=Matrices%20and%20arrays%20are%20the,is%20called%20a%20row%20vector.&text=This%20type%20of%20array%20is%20called%20a%20column%20vector.)
 
 ### Output of Array Display
 ![](https://i.imgur.com/dWBT793.png)
@@ -127,6 +137,8 @@ Tables are a tabular form of data that allows for storage of column-oriented dat
 ```Matlab
 cities1 = readtable('Cities1.csv');
 ```
+
+[Source for Tables](https://www.mathworks.com/help/matlab/tables.html)
 
 ### Table Output
 ![](https://i.imgur.com/ZGmxXRQ.png)
@@ -141,6 +153,8 @@ Below is an example of a struct created, with fields for an x position, y positi
 example = struct('x',{},'y',{}, 'name',{});
 ```
 
+[Source for Structs](https://www.mathworks.com/help/matlab/ref/struct.html)
+
 ## Cell Arrays
 Cell arrays are special type of array that stores data into cells, each cell can contain a variety of data. Cell arrays are indexed using curly brace notation "cellArray{1}" to return the elements of cell 1 of the array. Cell arrays are useful for nontabluar data that will be accessed through an index. Below is an example of the creation of a cell array:
 
@@ -148,11 +162,15 @@ Cell arrays are special type of array that stores data into cells, each cell can
 cellArray = {1, [1 2 3 4 5], "Hello"}
 ```
 
+[Source for Cell arrays](https://www.mathworks.com/help/matlab/cell-arrays.html)
+
 ### cellArray Display
 ![](https://i.imgur.com/ETGUGgR.png)
 
 ## Addons 
 Matlab includes native support for downloading and implementing user-defined functions and features known as add-ons. Addons can take many forms, such as changing the display theme of Matlab or adding extra toolboxes and simulations to comply with a specific design, such as support for specific FPGA implementations. This is a very helpful tool for those that use Matlab for a variety of purposes, as it allows for programmers to take advantage of extra functionality that is not natively supported without any extra effort being spared. I found myself downloading a few early on to improve the visual design and functionality of Matlab, such as using Matlab schemer to change my theme to a darker theme.
+
+[Source for addons](https://www.mathworks.com/help/matlab/add-ons.html)
 
 # Supported Paradigms
 ![](https://www.tutorialandexample.com/wp-content/uploads/2021/06/MATLAB-Features-2.png)
@@ -163,9 +181,10 @@ Matlab is a multi-paradigm language, it does not really follow any paradigm by d
 [Image Source](https://www.tutorialandexample.com/matlab-features/)
 
 ## Functional
-Functional Programming is often used in Matlab due to its extensive background in Mathematics and science. A functional program consists of functions.
+Functional Programming is often used in Matlab due to its extensive background in Mathematics and science. A functional program consists of functions. Each function 
 
 ## Imperative
+
 
 ## Procedural
 
@@ -173,4 +192,22 @@ Functional Programming is often used in Matlab due to its extensive background i
 
 ## Array Programming
 
+
+### [Source for Paradigms](https://www.geeksforgeeks.org/introduction-of-programming-paradigms/)
+
 # Under the Hood
+
+## Memory Management
+
+[Source for Memory Management](https://www.mathworks.com/help/matlab/matlab_prog/memory-allocation.html)
+
+
+## Matlab Runtime
+
+[Source for Runtime](https://www.mathworks.com/products/compiler/matlab-runtime.html#:~:text=The%20MATLAB%20Runtime%20is%20a,software%20components%20quickly%20and%20securely.)
+
+## Final Thoughts
+
+
+
+
